@@ -1,0 +1,1 @@
+{"slug":"ff7110492bd781b7","names":["dev.cotlet/tattoodo"],"host":"cotlet.dev","endpoint":"https://cotlet.dev/mcp/v1/tattoodo/connect","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

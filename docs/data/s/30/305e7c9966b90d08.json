@@ -1,0 +1,1 @@
+{"slug":"305e7c9966b90d08","names":["dev.cotlet/usesession"],"host":"cotlet.dev","endpoint":"https://cotlet.dev/mcp/v1/usesession/connect","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

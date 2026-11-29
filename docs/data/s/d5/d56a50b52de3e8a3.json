@@ -1,0 +1,1 @@
+{"slug":"d56a50b52de3e8a3","names":["ai.crit8/design-audit"],"host":"crit8.ai","endpoint":"https://crit8.ai/api/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

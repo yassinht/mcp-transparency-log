@@ -1,0 +1,1 @@
+{"slug":"0e77e350b7843f98","names":["dev.cotlet/ovatu"],"host":"cotlet.dev","endpoint":"https://cotlet.dev/mcp/v1/ovatu/connect","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}
