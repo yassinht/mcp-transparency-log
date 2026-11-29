@@ -1,0 +1,1 @@
+{"slug":"f138558cedf4a2c5","names":["com.peakfade/peakfade"],"host":"api.peakfade.com","endpoint":"https://api.peakfade.com/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

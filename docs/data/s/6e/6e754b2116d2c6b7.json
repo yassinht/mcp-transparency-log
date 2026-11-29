@@ -1,0 +1,1 @@
+{"slug":"6e754b2116d2c6b7","names":["com.syauth/syauth"],"host":"api.syauth.com","endpoint":"https://api.syauth.com/e/v1/assistant/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

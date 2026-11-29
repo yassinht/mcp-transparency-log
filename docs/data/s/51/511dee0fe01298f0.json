@@ -1,0 +1,1 @@
+{"slug":"511dee0fe01298f0","names":["io.github.truonggiang0111/wordpress-plugin-churn-spy-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?actors=ttyan0111/wordpress-plugin-churn-spy","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

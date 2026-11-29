@@ -1,0 +1,1 @@
+{"slug":"5f407e79a674dd9b","names":["io.github.poach-org/poach"],"host":"app.poach.vc","endpoint":"https://app.poach.vc/api/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

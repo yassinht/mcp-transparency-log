@@ -1,0 +1,1 @@
+{"slug":"5451ca3dfd01d900","names":["io.github.aw3-technology/aw3"],"host":"app.aw3.host","endpoint":"https://app.aw3.host/api/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d5432dcf0ffa6c6a","names":["eu.dayfive/dayfive"],"host":"app.dayfive.eu","endpoint":"https://app.dayfive.eu/cruella/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

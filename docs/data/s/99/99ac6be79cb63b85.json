@@ -1,0 +1,1 @@
+{"slug":"99ac6be79cb63b85","names":["io.github.CQR-Cybersecurity-LLC/insomnia-mcp","io.github.vulnz/insomnia-mcp"],"host":"mcp.insom.ai","endpoint":"https://mcp.insom.ai/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}

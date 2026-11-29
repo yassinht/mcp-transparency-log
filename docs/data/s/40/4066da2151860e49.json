@@ -1,0 +1,1 @@
+{"slug":"4066da2151860e49","names":["ai.mobiusengine/mogi"],"host":"jobagent-api.mobiusengine.ai","endpoint":"https://jobagent-api.mobiusengine.ai/mcp","first_seen":"2026-11-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-29","kind":"first_seen","outcome":"auth_required"}]}
