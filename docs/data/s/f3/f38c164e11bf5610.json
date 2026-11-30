@@ -1,0 +1,1 @@
+{"slug":"f38c164e11bf5610","names":["com.decidestay/decidestay"],"host":"app.decidestay.com","endpoint":"https://app.decidestay.com/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"396f36d67bd6f394","names":["io.github.dougfoltz/launchpath"],"host":"churchplantingchecklist.com","endpoint":"https://churchplantingchecklist.com/api/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

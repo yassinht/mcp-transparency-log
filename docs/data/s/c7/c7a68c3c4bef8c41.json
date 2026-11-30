@@ -1,0 +1,1 @@
+{"slug":"c7a68c3c4bef8c41","names":["com.searchcub/searchcub"],"host":"app.searchcub.com","endpoint":"https://app.searchcub.com/api/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"f4d69edc3370b154","names":["app.vercel.tendercite/tendercite"],"host":"tendercite.vercel.app","endpoint":"https://tendercite.vercel.app/mcp","first_seen":"2026-11-30","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"protocol_error"}]}
