@@ -1,0 +1,1 @@
+{"slug":"04cadd6f2044a923","names":["io.github.pagecraftAPI/broken-link-checker"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=pagecraft/broken-link-checker","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

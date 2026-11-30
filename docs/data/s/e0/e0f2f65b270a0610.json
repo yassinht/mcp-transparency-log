@@ -1,0 +1,1 @@
+{"slug":"e0f2f65b270a0610","names":["io.github.pagecraftAPI/companies-house-monitor"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=pagecraft/companies-house-monitor","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

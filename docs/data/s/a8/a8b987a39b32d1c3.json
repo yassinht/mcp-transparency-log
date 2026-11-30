@@ -1,0 +1,1 @@
+{"slug":"a8b987a39b32d1c3","names":["io.brightlanding/brightlanding"],"host":"app.brightlanding.io","endpoint":"https://app.brightlanding.io/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

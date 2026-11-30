@@ -1,0 +1,1 @@
+{"slug":"1c7749b5161d50f4","names":["dev.agentsverify/mcp"],"host":"api.agentsverify.dev","endpoint":"https://api.agentsverify.dev/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

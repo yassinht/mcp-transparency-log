@@ -1,0 +1,1 @@
+{"slug":"723cbae9d0548ae4","names":["io.github.pagecraftAPI/google-ads-transparency-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=pagecraft/google-ads-transparency-scraper","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

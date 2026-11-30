@@ -1,0 +1,1 @@
+{"slug":"c3d5303124633268","names":["io.github.niqitosiq/smetrix-mcp"],"host":"app.smetrix.ru","endpoint":"https://app.smetrix.ru/api/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}

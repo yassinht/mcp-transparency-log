@@ -1,0 +1,1 @@
+{"slug":"66a43d3b74c9f31f","names":["io.github.mellow-data/uk-companies-house-pdf-financials"],"host":"ut0IR2E2Nfsx5k8Z2.apify.actor","endpoint":"https://ut0IR2E2Nfsx5k8Z2.apify.actor/mcp","first_seen":"2026-11-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-11-30","kind":"first_seen","outcome":"auth_required"}]}
