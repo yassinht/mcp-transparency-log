@@ -1,0 +1,1 @@
+{"slug":"832d676967afd1af","names":["ai.adctrl/adctrl"],"host":"app.adctrl.ai","endpoint":"https://app.adctrl.ai/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

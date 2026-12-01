@@ -1,0 +1,1 @@
+{"slug":"259f81ffce49e555","names":["io.github.ajayveyron/superskope-mcp"],"host":"api.superskope.com","endpoint":"https://api.superskope.com/api/v1/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

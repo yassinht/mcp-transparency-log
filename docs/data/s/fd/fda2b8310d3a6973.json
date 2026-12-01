@@ -1,0 +1,1 @@
+{"slug":"fda2b8310d3a6973","names":["com.substrateai/claim-status"],"host":"mcp.substrateai.com","endpoint":"https://mcp.substrateai.com/claim-status","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

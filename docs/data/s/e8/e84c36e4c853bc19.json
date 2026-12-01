@@ -1,0 +1,1 @@
+{"slug":"e84c36e4c853bc19","names":["com.tryperfectmail/perfect-mail"],"host":"api.tryperfectmail.com","endpoint":"https://api.tryperfectmail.com/functions/v1/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

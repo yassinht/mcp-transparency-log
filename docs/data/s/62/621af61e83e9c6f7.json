@@ -1,0 +1,1 @@
+{"slug":"621af61e83e9c6f7","names":["app.universalmcp/digicert"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/digicert","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

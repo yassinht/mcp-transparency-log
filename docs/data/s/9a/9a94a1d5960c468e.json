@@ -1,0 +1,1 @@
+{"slug":"9a94a1d5960c468e","names":["inc.resolution/resolution"],"host":"mcp.resolution.inc","endpoint":"https://mcp.resolution.inc/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

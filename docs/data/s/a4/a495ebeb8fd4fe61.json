@@ -1,0 +1,1 @@
+{"slug":"a495ebeb8fd4fe61","names":["training.trackside/trackside"],"host":"mcp.trackside.training","endpoint":"https://mcp.trackside.training/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"41dcb3adca9d22d3","names":["com.fincalc/calculators"],"host":"api.fincalc.com","endpoint":"https://api.fincalc.com/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

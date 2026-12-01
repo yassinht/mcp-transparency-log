@@ -1,0 +1,1 @@
+{"slug":"f8b1bf6a034f5bbe","names":["app.zelta/mcp"],"host":"mcp.zelta.app","endpoint":"https://mcp.zelta.app/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

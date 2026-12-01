@@ -1,0 +1,1 @@
+{"slug":"cb69157c1ad166c6","names":["io.webz/seg-news"],"host":"mcp.webz.io","endpoint":"https://mcp.webz.io/news-segmentation/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}
