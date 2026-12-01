@@ -70,14 +70,14 @@ func cmdClassify(dir, a, b string) error {
 		}
 		total++
 
-		oldTools, err1 := toolsOf(dir, o.PageBlobs)
-		newTools, err2 := toolsOf(dir, n.PageBlobs)
-		if err1 != nil || err2 != nil || len(oldTools) == 0 || len(newTools) == 0 {
+		oldList, err1 := toolsOf(dir, o.PageBlobs)
+		newList, err2 := toolsOf(dir, n.PageBlobs)
+		if err1 != nil || err2 != nil || len(oldList) == 0 || len(newList) == 0 {
 			c.noBlob++
 			continue
 		}
 
-		kind, tool, before, aft := classifyServer(oldTools, newTools)
+		kind, tool, before, aft := classifyServer(toolMap(oldList), toolMap(newList))
 		switch kind {
 		case "description":
 			c.description++
@@ -204,13 +204,20 @@ func normalizeDigits(s string) string {
 	return string(b)
 }
 
-// toolsOf reads the archived tools/list responses and returns tools by name.
-// It accepts both response shapes MCP servers use: a plain JSON body, and an
-// SSE stream whose events may split one JSON message across several data:
-// lines. Handling only the first shape is why an earlier analysis could inspect
-// just 67 of 1,355 candidates.
-func toolsOf(dir string, blobs []string) (map[string]json.RawMessage, error) {
-	out := map[string]json.RawMessage{}
+// toolsOf reads the archived tools/list responses and returns every tool in
+// the order the server sent them. It accepts both response shapes MCP servers
+// use: a plain JSON body, and an SSE stream whose events may split one JSON
+// message across several data: lines. Handling only the first shape is why an
+// earlier analysis could inspect just 67 of 1,355 candidates.
+//
+// It used to return a map keyed by tool name. One server lists 379 tools of
+// which ten are called server_health, and the map kept one of the ten, so the
+// peer-list digest covered 370 tools while the row said 379, and nine
+// descriptions were never scanned. HISTOR found it by running this code on
+// their own reads (alexar76/histor#13). The log's own surface hash was never
+// affected: it is computed over the raw pages, not through here.
+func toolsOf(dir string, blobs []string) ([]json.RawMessage, error) {
+	var out []json.RawMessage
 	for _, h := range blobs {
 		body, err := store.ReadBlob(dir, h)
 		if err != nil {
@@ -230,7 +237,7 @@ func toolsOf(dir string, blobs []string) (map[string]json.RawMessage, error) {
 					Name string `json:"name"`
 				}
 				if json.Unmarshal(t, &nm) == nil && nm.Name != "" {
-					out[nm.Name] = t
+					out = append(out, t)
 				}
 			}
 		}
@@ -239,6 +246,28 @@ func toolsOf(dir string, blobs []string) (map[string]json.RawMessage, error) {
 		return nil, fmt.Errorf("no tools found in %d blob(s)", len(blobs))
 	}
 	return out, nil
+}
+
+// toolMap keys tools by name for the rule scan and the diff, which report by
+// name. A repeated name gets a numbered key (server_health, server_health (2),
+// ...) so that no tool is dropped and a report can still say which one it
+// means.
+func toolMap(tools []json.RawMessage) map[string]json.RawMessage {
+	out := make(map[string]json.RawMessage, len(tools))
+	seen := map[string]int{}
+	for _, t := range tools {
+		var nm struct {
+			Name string `json:"name"`
+		}
+		_ = json.Unmarshal(t, &nm)
+		seen[nm.Name]++
+		key := nm.Name
+		if n := seen[nm.Name]; n > 1 {
+			key = fmt.Sprintf("%s (%d)", nm.Name, n)
+		}
+		out[key] = t
+	}
+	return out
 }
 
 // jsonMessages pulls every JSON-RPC message out of a stored response body.

@@ -246,6 +246,11 @@ type obs struct {
 	PageBlobs  []string `json:"page_blobs"`
 	Host       string   `json:"host"`
 	ObservedAt string   `json:"observed_at"`
+	// How the list was read. Some servers answer a different list to each
+	// protocol revision, so a peer comparing digests needs to know which one
+	// this row was read in.
+	Handshake       string `json:"handshake"`
+	ProtocolVersion string `json:"protocol_version"`
 }
 
 func cmdDiff(dir, a, b string) error {
