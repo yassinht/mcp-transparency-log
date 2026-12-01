@@ -235,7 +235,7 @@ func cmdScanSince(dataDir, since, until, cacheDir, jsonOut string) error {
 					tot.Unreadable++
 					continue
 				}
-				hits = rules.Hits(tl, o.Host)
+				hits = rules.Hits(toolMap(tl), o.Host)
 				scanned++
 				if perr := cache.put(key, hits); perr != nil {
 					return perr

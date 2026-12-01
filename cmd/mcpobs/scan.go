@@ -141,13 +141,11 @@ func runScan(dataDir, runID string) (*scanReport, error) {
 		if err != nil {
 			continue
 		}
-		rep.scanServer(o, tl)
+		rep.scanServer(o, toolMap(tl))
 
-		raws := make([]json.RawMessage, 0, len(tl))
-		for _, raw := range tl {
-			raws = append(raws, raw)
-		}
-		if d, reason, derr := canon.JCSToolsDigest(raws); derr == nil {
+		// The digest takes the list as the server sent it: it sorts by name
+		// itself and keeps repeated names, as mcp-tool-set-digest/1 requires.
+		if d, reason, derr := canon.JCSToolsDigest(tl); derr == nil {
 			if d != "" {
 				rep.Digests[o.Endpoint] = d
 			} else {
