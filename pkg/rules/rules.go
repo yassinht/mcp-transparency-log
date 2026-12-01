@@ -195,7 +195,9 @@ func Categories() map[string]string {
 // verdicts are keyed by.
 func Version() string {
 	h := sha256.New()
-	fmt.Fprintf(h, "scan-cache/v1\n%d\n", LengthOutlier)
+	// v2: tools that share a name are all scanned now; v1 verdicts for such
+	// servers covered one of them, so the whole cache is re-asked once.
+	fmt.Fprintf(h, "scan-cache/v2\n%d\n", LengthOutlier)
 	for _, r := range Rules {
 		fmt.Fprintf(h, "%s\t%s\n", r.ID, r.Re.String())
 	}

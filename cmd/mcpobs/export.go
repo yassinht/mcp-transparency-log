@@ -442,10 +442,16 @@ func writePeersList(dataOut, runID string, latest map[string]obs, rep *scanRepor
 		Tools    int     `json:"tools,omitempty"`
 		Outcome  string  `json:"outcome,omitempty"`
 		Reason   string  `json:"reason,omitempty"`
+		// The revision the server chose for this read. A server may list
+		// different definitions to different revisions, and HISTOR's daily
+		// comparison reports such a row as that rather than as a disagreement.
+		Protocol  string `json:"protocol_version,omitempty"`
+		Handshake string `json:"handshake,omitempty"`
 	}
 	rows := make([]row, 0, len(latest))
 	for _, o := range latest {
-		r := row{Name: o.Server, Endpoint: o.Endpoint, ReadAt: o.ObservedAt, Tools: o.ToolCount}
+		r := row{Name: o.Server, Endpoint: o.Endpoint, ReadAt: o.ObservedAt, Tools: o.ToolCount,
+			Protocol: o.ProtocolVersion, Handshake: o.Handshake}
 		if d, ok := rep.Digests[o.Endpoint]; ok && o.Outcome == "ok" {
 			r.Digest = &d
 		} else {
@@ -490,6 +496,7 @@ func writePeersList(dataOut, runID string, latest map[string]obs, rep *scanRepor
 		"method":       "digest",
 		"digest":       "jcs-v1 / MTL/1 tool-set digest: contract {name, description, inputSchema, outputSchema?} per tool, sorted by name in UTF-16 code units, RFC 8785, SHA-256 as SRI",
 		"window_hours": 24,
+		"read_with":    "initialize handshake, offering 2025-06-18, 2025-03-26 and 2024-11-05; protocol_version on a row is the revision the server chose, handshake is how the session was opened",
 		"schedule":     "rewritten after every nightly census, about 04:00 UTC",
 		"since":        "2026-11-17",
 		"rows":         len(rows),
