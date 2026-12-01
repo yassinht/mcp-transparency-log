@@ -1,0 +1,1 @@
+{"slug":"b04a54e81291bc2a","names":["ai.nicia/nicia"],"host":"api.nicia.ai","endpoint":"https://api.nicia.ai/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"16adac82623f6275","names":["io.github.tordagaz-ops/carrydesk"],"host":"carrydesk.45.15.176.8.nip.io","endpoint":"https://carrydesk.45.15.176.8.nip.io/mcp","first_seen":"2026-12-01","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"protocol_error"}]}

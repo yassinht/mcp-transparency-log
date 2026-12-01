@@ -1,0 +1,1 @@
+{"slug":"63650665d733f615","names":["app.universalmcp/azure-web-apps"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/azure-web-apps","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

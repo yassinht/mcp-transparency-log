@@ -1,0 +1,1 @@
+{"slug":"be5011f9afcb5512","names":["io.github.tidyware-app/indeed-jobs-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=henrycrawl/indeed-jobs-scraper","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"82c8309ca534c1ff","names":["io.github.doogie-bigmack/powder-finder"],"host":"powderfinder.ai","endpoint":"https://powderfinder.ai/api/v1/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

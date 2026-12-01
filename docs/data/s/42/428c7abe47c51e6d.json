@@ -1,0 +1,1 @@
+{"slug":"428c7abe47c51e6d","names":["cloud.autowp/autowp"],"host":"mcp.autowp.cloud","endpoint":"https://mcp.autowp.cloud/mcp/autowp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"0dc0b157f9d8dad8","names":["online.kinderconnect/kinderconnect"],"host":"api.kinderconnect.online","endpoint":"https://api.kinderconnect.online/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

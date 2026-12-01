@@ -1,0 +1,1 @@
+{"slug":"8a719cddb32c0e7c","names":["io.github.RLouw/company-jobs-lookup"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-jobs-lookup","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

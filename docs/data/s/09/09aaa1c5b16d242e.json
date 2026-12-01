@@ -1,0 +1,1 @@
+{"slug":"09aaa1c5b16d242e","names":["com.grovehq/grove"],"host":"grovehq.app","endpoint":"https://grovehq.app/api/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

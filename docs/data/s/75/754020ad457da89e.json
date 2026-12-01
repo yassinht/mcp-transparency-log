@@ -1,0 +1,1 @@
+{"slug":"754020ad457da89e","names":["com.fairlymint/account"],"host":"fairlymint.com","endpoint":"https://fairlymint.com/api/mcp/account","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

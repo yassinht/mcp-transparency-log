@@ -1,0 +1,1 @@
+{"slug":"f965b30ab3264d93","names":["ai.trader/mcp"],"host":"trader.ai","endpoint":"https://trader.ai/api/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

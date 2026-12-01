@@ -1,0 +1,1 @@
+{"slug":"dcb4c0a7b59a54b1","names":["com.wsmartsender/wasmartsender"],"host":"public-api.wsmartsender.com","endpoint":"https://public-api.wsmartsender.com/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}

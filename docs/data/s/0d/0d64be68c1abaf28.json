@@ -1,0 +1,1 @@
+{"slug":"0d64be68c1abaf28","names":["io.boldo/boldo"],"host":"app.boldo.io","endpoint":"https://app.boldo.io/api/mcp","first_seen":"2026-12-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-01","kind":"first_seen","outcome":"auth_required"}]}
