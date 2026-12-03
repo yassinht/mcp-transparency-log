@@ -1,0 +1,1 @@
+{"slug":"49ae498a1dc93692","names":["app.authproxy/dashboard"],"host":"dash.authproxy.app","endpoint":"https://dash.authproxy.app/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

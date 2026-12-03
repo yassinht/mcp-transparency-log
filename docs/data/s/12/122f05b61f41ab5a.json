@@ -1,0 +1,1 @@
+{"slug":"122f05b61f41ab5a","names":["io.westara/mcp"],"host":"app.westara.io","endpoint":"https://app.westara.io/api/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

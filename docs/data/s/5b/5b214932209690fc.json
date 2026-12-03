@@ -1,0 +1,1 @@
+{"slug":"5b214932209690fc","names":["com.helenis-api/news-search"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=helenisapi/google-news-scraper-ai-briefing","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

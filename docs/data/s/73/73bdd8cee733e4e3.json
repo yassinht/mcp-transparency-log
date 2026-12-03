@@ -1,0 +1,1 @@
+{"slug":"73bdd8cee733e4e3","names":["app.loyalstay/loyal-stay"],"host":"admin.loyalstay.app","endpoint":"https://admin.loyalstay.app/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"b55ee2e160878faa","names":["med.jacks/studio"],"host":"app.jacks.med","endpoint":"https://app.jacks.med/api/mcp/studio","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

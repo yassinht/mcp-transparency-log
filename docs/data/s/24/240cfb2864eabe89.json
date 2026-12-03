@@ -1,0 +1,1 @@
+{"slug":"240cfb2864eabe89","names":["pro.agentinbox/agentinboxpro"],"host":"api.agentinbox.pro","endpoint":"https://api.agentinbox.pro/api/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

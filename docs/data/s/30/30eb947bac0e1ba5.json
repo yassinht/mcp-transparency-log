@@ -1,0 +1,1 @@
+{"slug":"30eb947bac0e1ba5","names":["dev.zaltrack/mcp"],"host":"www.zaltrack.dev","endpoint":"https://www.zaltrack.dev/api/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"222c2cab56035ff7","names":["cloud.team2fa/team2fa"],"host":"www.team2fa.cloud","endpoint":"https://www.team2fa.cloud/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"540385a18ab524d1","names":["io.brandextractor/brandextractor"],"host":"app.brandextractor.io","endpoint":"https://app.brandextractor.io/api/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

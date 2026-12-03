@@ -1,0 +1,1 @@
+{"slug":"5ae7126d5613c489","names":["app.anyx/whatsapp-groups"],"host":"anyx.dev","endpoint":"https://anyx.dev/api/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

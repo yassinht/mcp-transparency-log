@@ -1,0 +1,1 @@
+{"slug":"402efbacd7f6d063","names":["io.github.umairalisadaqat/weinc-launch"],"host":"my.we.inc","endpoint":"https://my.we.inc/api/launch/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

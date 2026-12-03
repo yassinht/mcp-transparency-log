@@ -1,0 +1,1 @@
+{"slug":"1653a6d909bbf5bf","names":["com.sporeline/sporeline"],"host":"api.sporeline.com","endpoint":"https://api.sporeline.com/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"protocol_error"}]}

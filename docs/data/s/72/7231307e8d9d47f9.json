@@ -1,0 +1,1 @@
+{"slug":"7231307e8d9d47f9","names":["com.polyalerthub/mcp"],"host":"mcp.polyalerthub.com","endpoint":"https://mcp.polyalerthub.com/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

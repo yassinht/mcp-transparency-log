@@ -1,0 +1,1 @@
+{"slug":"8b94fb3dfb8ac36b","names":["io.github.cipherhouse-hq/korea-national-assembly-bills"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=cipherhouse/korea-national-assembly-bills","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"ed7267ea30468d22","names":["one.truto/platform"],"host":"api.truto.one","endpoint":"https://api.truto.one/platform/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

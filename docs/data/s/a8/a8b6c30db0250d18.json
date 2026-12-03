@@ -1,0 +1,1 @@
+{"slug":"a8b6c30db0250d18","names":["xyz.quantumatlas/verified-news-hub","xyz.quantumatlas/x402-payment-hub"],"host":"x402.quantumatlas.xyz","endpoint":"https://x402.quantumatlas.xyz/news/mcp","first_seen":"2026-12-02","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"protocol_error"}]}
