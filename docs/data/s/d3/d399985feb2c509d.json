@@ -1,0 +1,1 @@
+{"slug":"d399985feb2c509d","names":["com.hitfactorapp/youtube-mcp"],"host":"hitfactorapp.com","endpoint":"https://hitfactorapp.com/api/v1/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

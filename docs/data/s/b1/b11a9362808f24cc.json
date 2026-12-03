@@ -1,0 +1,1 @@
+{"slug":"b11a9362808f24cc","names":["io.github.econumo/econumo"],"host":"app.econumo.com","endpoint":"https://app.econumo.com/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

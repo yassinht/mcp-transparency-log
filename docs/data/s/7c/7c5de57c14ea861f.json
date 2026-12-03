@@ -1,0 +1,1 @@
+{"slug":"7c5de57c14ea861f","names":["fr.cpilote/cpilote"],"host":"app.cpilote.fr","endpoint":"https://app.cpilote.fr/api/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

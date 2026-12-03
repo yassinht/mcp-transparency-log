@@ -1,0 +1,1 @@
+{"slug":"d9971c5699c3b469","names":["dev.watchlog/mcp"],"host":"www.watchlog.dev","endpoint":"https://www.watchlog.dev/api/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"67cc13507bfd69e2","names":["ai.adaptionlabs/adaption"],"host":"api.prod.adaptionlabs.ai","endpoint":"https://api.prod.adaptionlabs.ai/api/v1/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

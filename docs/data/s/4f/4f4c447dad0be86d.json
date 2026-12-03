@@ -1,0 +1,1 @@
+{"slug":"4f4c447dad0be86d","names":["io.github.coregentdevspace/product-page-lookup"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=coregent/product-page-lookup","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

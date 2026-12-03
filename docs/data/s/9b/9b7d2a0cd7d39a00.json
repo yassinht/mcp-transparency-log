@@ -1,0 +1,1 @@
+{"slug":"9b7d2a0cd7d39a00","names":["com.inventoryflow/inventoryflow"],"host":"api.inventoryflow.com","endpoint":"https://api.inventoryflow.com/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

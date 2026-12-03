@@ -1,0 +1,1 @@
+{"slug":"00e0d86a58eee514","names":["com.gochugen/gochugen"],"host":"app.gochugen.com","endpoint":"https://app.gochugen.com/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

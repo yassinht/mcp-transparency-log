@@ -1,0 +1,1 @@
+{"slug":"8b67c732d420ffb1","names":["io.github.exla-ai/libra-logs-mcp"],"host":"libra.exla.ai","endpoint":"https://libra.exla.ai/logs/api/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"a06070c37ad4cb35","names":["com.briopost/briopost"],"host":"my.briopost.com","endpoint":"https://my.briopost.com/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

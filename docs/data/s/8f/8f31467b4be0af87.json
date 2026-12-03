@@ -1,0 +1,1 @@
+{"slug":"8f31467b4be0af87","names":["dev.pullinsights/pull-insights"],"host":"account.pullinsights.dev","endpoint":"https://account.pullinsights.dev/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

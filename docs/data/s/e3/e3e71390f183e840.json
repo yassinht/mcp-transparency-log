@@ -1,0 +1,1 @@
+{"slug":"e3e71390f183e840","names":["io.github.calypso-so/whatsapp-agent-mcp-server"],"host":"whatsapp-mcp.calypso.so","endpoint":"https://whatsapp-mcp.calypso.so/whatsapp/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

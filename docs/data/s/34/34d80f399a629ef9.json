@@ -1,0 +1,1 @@
+{"slug":"34d80f399a629ef9","names":["ai.bolna.mcp/server"],"host":"mcp.bolna.ai","endpoint":"https://mcp.bolna.ai/api/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

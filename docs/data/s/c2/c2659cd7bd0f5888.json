@@ -1,0 +1,1 @@
+{"slug":"c2659cd7bd0f5888","names":["ai.starithm/transients"],"host":"mcp.starithm.ai","endpoint":"https://mcp.starithm.ai/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

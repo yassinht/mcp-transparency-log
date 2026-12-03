@@ -1,0 +1,1 @@
+{"slug":"cd95fcc314acebd3","names":["ai.mnrv/minerva"],"host":"mcp.mnrv.ai","endpoint":"https://mcp.mnrv.ai/mcp","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

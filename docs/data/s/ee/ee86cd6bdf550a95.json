@@ -1,0 +1,1 @@
+{"slug":"ee86cd6bdf550a95","names":["ai.finic/finic"],"host":"api.finic.ai","endpoint":"https://api.finic.ai/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

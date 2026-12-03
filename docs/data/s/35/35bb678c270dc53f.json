@@ -1,0 +1,1 @@
+{"slug":"35bb678c270dc53f","names":["com.blackexecutivejournal/bej"],"host":"api.blackexecutivejournal.com","endpoint":"https://api.blackexecutivejournal.com/v1/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

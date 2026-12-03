@@ -1,0 +1,1 @@
+{"slug":"fbc0120d7b2b20b1","names":["com.helenis-api/transcription"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=helenisapi/audio-video-transcription-speech-to-text","first_seen":"2026-12-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-02","kind":"first_seen","outcome":"auth_required"}]}

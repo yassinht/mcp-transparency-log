@@ -1,0 +1,1 @@
+{"slug":"d27bc8dbba584b9b","names":["xyz.setova/connect"],"host":"app.setova.xyz","endpoint":"https://app.setova.xyz/api/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

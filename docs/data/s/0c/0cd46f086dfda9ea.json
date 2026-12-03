@@ -1,0 +1,1 @@
+{"slug":"0cd46f086dfda9ea","names":["app.matrixify/matrixify"],"host":"mcp.matrixify.app","endpoint":"https://mcp.matrixify.app/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

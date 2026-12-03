@@ -1,0 +1,1 @@
+{"slug":"95b5962641469848","names":["io.github.WebDecoy/webdecoy"],"host":"mcp.webdecoy.com","endpoint":"https://mcp.webdecoy.com/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

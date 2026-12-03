@@ -1,0 +1,1 @@
+{"slug":"a99c2dd38c87ab19","names":["net.tradeeasyai/tradeeasy"],"host":"api.tradeeasyai.net","endpoint":"https://api.tradeeasyai.net/public/v1/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"9653c3d6b6a492fe","names":["io.github.umairalisadaqat/weinc-instant"],"host":"my.we.inc","endpoint":"https://my.we.inc/api/instant/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}

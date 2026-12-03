@@ -1,0 +1,1 @@
+{"slug":"eb9d23e1fc93982c","names":["shop.smplly/shop"],"host":"app.smplly.shop","endpoint":"https://app.smplly.shop/mcp","first_seen":"2026-12-03","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-03","kind":"first_seen","outcome":"auth_required"}]}
