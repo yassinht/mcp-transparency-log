@@ -62,6 +62,46 @@ index_dated() {
   git commit -q -m "Index dated peer lists $(date -u +%Y-%m-%d)" || true
 }
 
+# The rule history: every night since the first census, replayed from the
+# archived bytes. Verdicts are cached by (surface, host) under a key derived
+# from the rule set, so a quiet night costs minutes, and a rule edited
+# tomorrow is re-asked of the whole history. One file, rewritten nightly; the
+# scan page reads it.
+#
+# It runs only after tonight's head is pushed, and under a time cap. It used
+# to run before the commit, and on 2026-12-02 a cold replay (the cache key had
+# changed the day before) ran past the unit's six-hour limit on a cold disk;
+# systemd killed the job and the signed head sat unpublished until the next
+# night. The history page is a derivation; the head is the record. Nothing
+# derived may stand between a signed head and its publication. A capped
+# replay that is cut short loses nothing: the cache keeps every verdict
+# written so far and the next night carries on from there.
+#
+# Two replays appending to one cache file would interleave their lines; if
+# one is already running (a manual replay), tonight's refresh waits for
+# tomorrow rather than racing it.
+replay_rules() {
+  [ -x "$APP_DIR/mcpobs" ] || return 0
+  if pgrep -f "mcpobs .*--since" >/dev/null 2>&1; then
+    log "rule history replay already running; skipped tonight"
+    return 0
+  fi
+  if ! timeout -k 60s 3h nice -n 10 "$APP_DIR/mcpobs" --data "$APP_DIR/data" --since 2026-08-30 \
+      --scan-json "$CLONE/docs/data/scan-history.json" scan >/dev/null 2>>"$LOG_DIR/scan-history.log"; then
+    log "rule history replay did not finish (failed or cut at 3h); see scan-history.log"
+    git checkout -- docs/data/scan-history.json 2>/dev/null || true
+    return 0
+  fi
+  git add docs/data/scan-history.json 2>/dev/null || return 0
+  git diff --cached --quiet && return 0
+  git commit -q -m "Rule history $(date -u +%Y-%m-%d)" || return 0
+  if git push -q origin HEAD 2>&1; then
+    log "rule history published"
+  else
+    log "rule history committed; push failed, the next run retries"
+  fi
+}
+
 [ -d "$CLONE/.git" ] || { log "no clone at $CLONE; skipping"; exit 0; }
 
 # Only ever copy the public artefacts. The private key lives beside them and
@@ -150,21 +190,8 @@ if [ -x "$APP_DIR/mcpobs" ]; then
     # untouched when nothing about that server changed, so on a quiet night
     # this stages a few hundred small files, not thirty thousand.
     git add docs/data/s docs/data/badge docs/data/scan.json docs/data/peers 2>/dev/null || true
-    # The rule history: every night since the first census, replayed from the
-    # archived bytes. Verdicts are cached by (surface, host) under a key
-    # derived from the rule set, so a quiet night costs minutes, and a rule
-    # edited tomorrow is re-asked of the whole history. One file, rewritten
-    # nightly; the scan page reads it.
-    # Two replays appending to one cache file would interleave their lines;
-    # if one is already running (a manual replay), tonight's refresh waits
-    # for tomorrow rather than racing it.
-    if pgrep -f "mcpobs .*--since" >/dev/null 2>&1; then
-      log "rule history replay already running; skipped tonight"
-    elif "$APP_DIR/mcpobs" --data "$APP_DIR/data" --since 2026-08-30 --scan-json "$CLONE/docs/data/scan-history.json" scan >/dev/null 2>>"$LOG_DIR/scan-history.log"; then
-      git add docs/data/scan-history.json 2>/dev/null || true
-    else
-      log "rule history replay failed; see scan-history.log"
-    fi
+    # The rule-history replay used to run here, before the head was pushed.
+    # It now runs in replay_rules, after the push: see that function.
     last=$(git log -1 --format=%ct -- docs/data/servers.json 2>/dev/null || echo 0)
     if [ "$(( ($(date +%s) - last) / 86400 ))" -ge 7 ]; then
       git add docs/data/servers.json 2>/dev/null || true
@@ -187,6 +214,7 @@ if [ "$copied" -eq 0 ]; then
   index_dated
   if git push -q origin HEAD 2>&1; then
     log "pushed $unpushed pending commit(s)"
+    replay_rules
     exit 0
   fi
   log "push still failing"
@@ -212,6 +240,7 @@ index_dated
 
 if git push -q origin HEAD 2>&1; then
   log "published $copied file(s), tree size ${size:-?}"
+  replay_rules
   exit 0
 fi
 log "push failed; the commit is local"

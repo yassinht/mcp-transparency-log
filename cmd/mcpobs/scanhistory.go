@@ -2,12 +2,15 @@ package main
 
 import (
 	"bufio"
+	"context"
 	"encoding/json"
 	"fmt"
 	"os"
+	"os/signal"
 	"path/filepath"
 	"sort"
 	"strings"
+	"syscall"
 	"time"
 
 	"github.com/yassinht/mcp-transparency-log/pkg/rules"
@@ -48,7 +51,19 @@ func openScanCache(dir string) (*scanCache, error) {
 		return nil, err
 	}
 	c := &scanCache{path: filepath.Join(dir, "rules-"+rules.Version()+".jsonl"), entries: map[string]map[string]scanHit{}}
+	// A replay that was cut (a time cap, a kill, a full disk) can leave the
+	// file ending in half a line. The half-line is unreadable and is skipped;
+	// what must not happen is the next entry being appended onto it, which
+	// would lose that entry too. So the file is checked for a trailing
+	// newline and given one before anything new is written.
+	needNL := false
 	if f, err := os.Open(c.path); err == nil {
+		if st, serr := f.Stat(); serr == nil && st.Size() > 0 {
+			var last [1]byte
+			if _, rerr := f.ReadAt(last[:], st.Size()-1); rerr == nil && last[0] != '\n' {
+				needNL = true
+			}
+		}
 		sc := bufio.NewScanner(f)
 		sc.Buffer(make([]byte, 0, 64*1024), 16<<20)
 		for sc.Scan() {
@@ -65,6 +80,11 @@ func openScanCache(dir string) (*scanCache, error) {
 		return nil, err
 	}
 	c.f, c.w = f, bufio.NewWriterSize(f, 1<<20)
+	if needNL {
+		if err := c.w.WriteByte('\n'); err != nil {
+			return nil, err
+		}
+	}
 	return c, nil
 }
 
@@ -80,8 +100,16 @@ func (c *scanCache) put(key string, hits map[string]scanHit) error {
 	if err != nil {
 		return err
 	}
-	_, err = c.w.Write(append(b, '\n'))
-	return err
+	if _, err = c.w.Write(append(b, '\n')); err != nil {
+		return err
+	}
+	// Verdicts reach the disk in batches, so a kill the program never sees
+	// (SIGKILL, the OOM killer) costs at most a thousand of them, not the
+	// megabyte the writer would otherwise be holding.
+	if c.added%1000 == 0 {
+		return c.w.Flush()
+	}
+	return nil
 }
 
 func (c *scanCache) close() error {
@@ -188,6 +216,14 @@ func cmdScanSince(dataDir, since, until, cacheDir, jsonOut string) error {
 		return err
 	}
 	defer cache.close()
+	// A cold replay (every verdict re-asked after a rule edit) takes hours,
+	// and the nightly unit runs it under a time cap. When the cap sends
+	// SIGTERM, the loop stops at the next surface, the deferred close flushes
+	// every verdict written so far, and the next night carries on from the
+	// cache. Without this Go's default handler exits on the spot and the
+	// writer's buffer is lost with it.
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
 	fmt.Fprintf(os.Stderr, "replaying %d rules over %d nights (%s → %s); cache %s holds %d surfaces\n",
 		len(scanOrder()), len(runs), runs[0][:10], runs[len(runs)-1][:10], filepath.Base(cache.path), cache.loaded)
 
@@ -221,6 +257,9 @@ func cmdScanSince(dataDir, since, until, cacheDir, jsonOut string) error {
 		newTonight := map[string]int{}
 		seenEndpoint := map[string]bool{}
 		for _, o := range list {
+			if ctx.Err() != nil {
+				return fmt.Errorf("replay interrupted during %s: %d surfaces scanned tonight are kept in %s", date, scanned, filepath.Base(cache.path))
+			}
 			if seenEndpoint[o.Endpoint] {
 				continue // two registry names on one endpoint: one server
 			}
