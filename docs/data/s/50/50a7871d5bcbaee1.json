@@ -1,0 +1,1 @@
+{"slug":"50a7871d5bcbaee1","names":["app.redly/redly"],"host":"app.redly.app","endpoint":"https://app.redly.app/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

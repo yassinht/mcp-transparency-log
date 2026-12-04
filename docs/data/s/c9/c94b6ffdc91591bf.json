@@ -1,0 +1,1 @@
+{"slug":"c94b6ffdc91591bf","names":["app.honestexpenses/honestexpenses"],"host":"honestexpenses.app","endpoint":"https://honestexpenses.app/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

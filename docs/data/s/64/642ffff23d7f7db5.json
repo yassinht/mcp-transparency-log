@@ -1,0 +1,1 @@
+{"slug":"642ffff23d7f7db5","names":["io.github.CueTheApp/cue"],"host":"ai.cuetheapp.com","endpoint":"https://ai.cuetheapp.com/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

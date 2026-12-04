@@ -1,0 +1,1 @@
+{"slug":"a0949d8afcb7cbd1","names":["app.kaitako/kaitako"],"host":"europe-west1-jarvis-apl.cloudfunctions.net","endpoint":"https://europe-west1-jarvis-apl.cloudfunctions.net/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

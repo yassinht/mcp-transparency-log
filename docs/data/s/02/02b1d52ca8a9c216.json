@@ -1,0 +1,1 @@
+{"slug":"02b1d52ca8a9c216","names":["com.marketingtracer/marketingtracer"],"host":"app.marketingtracer.com","endpoint":"https://app.marketingtracer.com/rest/mcp/server","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}
