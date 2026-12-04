@@ -1,0 +1,1 @@
+{"slug":"38447605df2749f9","names":["app.universalmcp/eightfold-ai"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/eightfold-ai","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

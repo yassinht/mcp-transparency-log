@@ -1,0 +1,1 @@
+{"slug":"7e2e88ab2dcea397","names":["io.github.appscend-ai/appscend"],"host":"api.appscend.ai","endpoint":"https://api.appscend.ai/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

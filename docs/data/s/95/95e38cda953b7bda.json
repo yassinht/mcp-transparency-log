@@ -1,0 +1,1 @@
+{"slug":"95e38cda953b7bda","names":["ai.hiapi/mcp"],"host":"mcp.hiapi.sh","endpoint":"https://mcp.hiapi.sh/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"a23505c16240523a","names":["app.universalmcp/have-i-been-pwned"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/have-i-been-pwned","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

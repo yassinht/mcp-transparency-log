@@ -1,0 +1,1 @@
+{"slug":"30aa93eeb40ff9fd","names":["io.github.benthepythondev00/snapchat-stories"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=benthepythondev/snapchat-stories-scraper","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

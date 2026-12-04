@@ -1,0 +1,1 @@
+{"slug":"d5a1bc75b8ca8989","names":["app.gymfile/mcp"],"host":"mcp.gymfile.app","endpoint":"https://mcp.gymfile.app/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

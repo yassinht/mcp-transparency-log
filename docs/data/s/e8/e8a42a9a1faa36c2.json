@@ -1,0 +1,1 @@
+{"slug":"e8a42a9a1faa36c2","names":["one.vexioncards/mcp"],"host":"api.vexioncards.one","endpoint":"https://api.vexioncards.one/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

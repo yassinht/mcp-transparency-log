@@ -1,0 +1,1 @@
+{"slug":"7d57a8677aaccf6d","names":["io.github.jbperks/vibe-app-scanner"],"host":"api.vibeappscanner.com","endpoint":"https://api.vibeappscanner.com/mcp/directory","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

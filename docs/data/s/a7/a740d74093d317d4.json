@@ -1,0 +1,1 @@
+{"slug":"a740d74093d317d4","names":["ai.flinger/mcp"],"host":"mcp.flinger.ai","endpoint":"https://mcp.flinger.ai/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

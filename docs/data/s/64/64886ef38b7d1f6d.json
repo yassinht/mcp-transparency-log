@@ -1,0 +1,1 @@
+{"slug":"64886ef38b7d1f6d","names":["com.getflightplan/flightplan"],"host":"api.getflightplan.com","endpoint":"https://api.getflightplan.com/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d5ce13868dbbe0ae","names":["io.github.dlaneycreative-design/llamachat"],"host":"llamachat.lol","endpoint":"https://llamachat.lol/api/v2/mcp","first_seen":"2026-12-04","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-04","kind":"first_seen","outcome":"auth_required"}]}
