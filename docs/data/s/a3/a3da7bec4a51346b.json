@@ -1,0 +1,1 @@
+{"slug":"a3da7bec4a51346b","names":["fi.24rent/vehicle-search"],"host":"mcp-api.24rent.fi","endpoint":"https://mcp-api.24rent.fi/api/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

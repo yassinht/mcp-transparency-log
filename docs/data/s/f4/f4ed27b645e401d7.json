@@ -1,0 +1,1 @@
+{"slug":"f4ed27b645e401d7","names":["com.hurricanesync/hurricanesync"],"host":"api.hurricanesync.com","endpoint":"https://api.hurricanesync.com/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

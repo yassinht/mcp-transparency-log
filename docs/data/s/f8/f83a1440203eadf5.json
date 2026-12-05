@@ -1,0 +1,1 @@
+{"slug":"f83a1440203eadf5","names":["ai.open-climate/emission-factors"],"host":"mcp.open-climate.ai","endpoint":"https://mcp.open-climate.ai/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

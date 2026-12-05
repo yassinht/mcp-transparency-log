@@ -1,0 +1,1 @@
+{"slug":"710081d575a1a264","names":["ai.wavesurge/wavesurge","io.github.jiahuamld/wavesurge"],"host":"wavesurge.ai","endpoint":"https://wavesurge.ai/api/v1/mcp/creator-search","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

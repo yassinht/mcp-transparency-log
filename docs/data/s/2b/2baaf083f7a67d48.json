@@ -1,0 +1,1 @@
+{"slug":"2baaf083f7a67d48","names":["io.github.CleanScrape/jobs"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

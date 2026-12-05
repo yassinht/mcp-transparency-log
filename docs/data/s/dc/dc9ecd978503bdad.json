@@ -1,0 +1,1 @@
+{"slug":"dc9ecd978503bdad","names":["fi.chronicle/connect"],"host":"connect.chronicle.fi","endpoint":"https://connect.chronicle.fi/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

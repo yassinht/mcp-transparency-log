@@ -1,0 +1,1 @@
+{"slug":"d93a254687881de0","names":["io.github.nicokacz/alertsdown"],"host":"api.alertsdown.com","endpoint":"https://api.alertsdown.com/api/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

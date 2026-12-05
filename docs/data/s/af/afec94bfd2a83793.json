@@ -1,0 +1,1 @@
+{"slug":"afec94bfd2a83793","names":["io.github.hanzoai/mcp"],"host":"api.hanzo.ai","endpoint":"https://api.hanzo.ai/v1/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}
