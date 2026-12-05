@@ -1,0 +1,1 @@
+{"slug":"1a6f289dd983c913","names":["dev.wiki/wiki"],"host":"app.wiki.dev","endpoint":"https://app.wiki.dev/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

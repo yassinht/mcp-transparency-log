@@ -1,0 +1,1 @@
+{"slug":"675d3c7877ed8e78","names":["app.interactivesign/interactive-sign"],"host":"mcp.interactivesign.app","endpoint":"https://mcp.interactivesign.app/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"a1c11081444717f1","names":["io.github.liltrickz/helix-mcp"],"host":"mcp.gethelix.es","endpoint":"https://mcp.gethelix.es/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"ef350a67560becd2","names":["ch.devguard/mcp"],"host":"app.devguard.ch","endpoint":"https://app.devguard.ch/api/mcp/","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

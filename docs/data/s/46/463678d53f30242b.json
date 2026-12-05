@@ -1,0 +1,1 @@
+{"slug":"463678d53f30242b","names":["io.github.inkworks-uk/uk-procurement"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=zaphod-b/uk-contract-winners,zaphod-b/uk-tender-radar","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

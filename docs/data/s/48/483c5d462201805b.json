@@ -1,0 +1,1 @@
+{"slug":"483c5d462201805b","names":["com.serverscan/scan-manager"],"host":"www.serverscan.com","endpoint":"https://www.serverscan.com/api/v1/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

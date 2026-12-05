@@ -1,0 +1,1 @@
+{"slug":"b4af0eeb44c0411c","names":["app.aufilm/aufilm"],"host":"aufilm.app","endpoint":"https://aufilm.app/mcp/claude","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

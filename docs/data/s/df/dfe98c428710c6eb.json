@@ -1,0 +1,1 @@
+{"slug":"dfe98c428710c6eb","names":["church.engagespot/mcp"],"host":"app.engagespot.church","endpoint":"https://app.engagespot.church/mcp","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

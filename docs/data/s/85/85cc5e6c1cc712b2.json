@@ -1,0 +1,1 @@
+{"slug":"85cc5e6c1cc712b2","names":["io.github.datadmon/spyfu-seo-ppc-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=data_daemon/spyfu-seo-ppc-scraper","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

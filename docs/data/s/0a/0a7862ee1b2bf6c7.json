@@ -1,0 +1,1 @@
+{"slug":"0a7862ee1b2bf6c7","names":["com.turnosx/backoffice"],"host":"api.turnosx.com","endpoint":"https://api.turnosx.com/mcp/backoffice","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}

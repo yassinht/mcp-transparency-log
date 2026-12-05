@@ -1,0 +1,1 @@
+{"slug":"5eb9037ecc406acd","names":["il.co.best-basket/best-basket"],"host":"best-basket.co.il","endpoint":"https://best-basket.co.il/api/mcp/account","first_seen":"2026-12-05","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-05","kind":"first_seen","outcome":"auth_required"}]}
