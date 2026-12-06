@@ -1,0 +1,1 @@
+{"slug":"8b56a0055e661961","names":["app.aitranscription/ai-transcription"],"host":"aitranscription.app","endpoint":"https://aitranscription.app/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

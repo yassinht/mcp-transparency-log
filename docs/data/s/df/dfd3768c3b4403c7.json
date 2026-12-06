@@ -1,0 +1,1 @@
+{"slug":"dfd3768c3b4403c7","names":["io.github.eyal-gor/cerver"],"host":"gateway.cerver.ai","endpoint":"https://gateway.cerver.ai/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

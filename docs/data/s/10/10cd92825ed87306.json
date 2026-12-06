@@ -1,0 +1,1 @@
+{"slug":"10cd92825ed87306","names":["app.vercel.telarapp/telar"],"host":"telarapp.vercel.app","endpoint":"https://telarapp.vercel.app/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

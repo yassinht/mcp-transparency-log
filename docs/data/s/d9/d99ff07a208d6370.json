@@ -1,0 +1,1 @@
+{"slug":"d99ff07a208d6370","names":["com.shoofai/shoof"],"host":"api.shoofai.com","endpoint":"https://api.shoofai.com/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

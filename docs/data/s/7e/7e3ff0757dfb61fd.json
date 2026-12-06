@@ -1,0 +1,1 @@
+{"slug":"7e3ff0757dfb61fd","names":["com.martllm/mcp"],"host":"api.martllm.com","endpoint":"https://api.martllm.com/mcp/connect","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d800df5f5edf938f","names":["com.alpinedataworks/master-source-catalog"],"host":"catalog.alpinedataworks.com","endpoint":"https://catalog.alpinedataworks.com/oauth/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}
