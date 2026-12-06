@@ -1,0 +1,1 @@
+{"slug":"e33f1adb315806c0","names":["com.ohspotted/mcp"],"host":"www.ohspotted.com","endpoint":"https://www.ohspotted.com/api/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

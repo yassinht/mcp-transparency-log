@@ -1,0 +1,1 @@
+{"slug":"6847d861b18a11aa","names":["dev.octri/resend"],"host":"api.octri.dev","endpoint":"https://api.octri.dev/api/v1/public/mcp/6ad2387e65b8be2f3839886f/mcp","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"ee50f64ffc4bffd6","names":["io.mangagen/mangagen"],"host":"api.mangagen.io","endpoint":"https://api.mangagen.io/api/creator/mcp/","first_seen":"2026-12-06","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-06","kind":"first_seen","outcome":"auth_required"}]}
