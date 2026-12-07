@@ -1,0 +1,1 @@
+{"slug":"81da098bd3a80150","names":["app.referradar/mcp"],"host":"referradar.app","endpoint":"https://referradar.app/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

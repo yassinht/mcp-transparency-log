@@ -1,0 +1,1 @@
+{"slug":"1c6142fc38e766b1","names":["io.github.apifymcpfactory-droid/news-coverage-evidence"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

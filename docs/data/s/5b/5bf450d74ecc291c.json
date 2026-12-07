@@ -1,0 +1,1 @@
+{"slug":"5bf450d74ecc291c","names":["io.habitpocket/habit-pocket"],"host":"api.habitpocket.io","endpoint":"https://api.habitpocket.io/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

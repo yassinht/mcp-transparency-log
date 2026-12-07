@@ -1,0 +1,1 @@
+{"slug":"f9f4dfc85a5c7af8","names":["app.thehq/hifdhq"],"host":"api.thehq.app","endpoint":"https://api.thehq.app/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}
