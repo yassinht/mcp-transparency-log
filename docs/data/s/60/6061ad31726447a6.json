@@ -1,0 +1,1 @@
+{"slug":"6061ad31726447a6","names":["com.moyoplan/moyo"],"host":"api.moyoplan.com","endpoint":"https://api.moyoplan.com/open-api/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

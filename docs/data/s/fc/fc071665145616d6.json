@@ -1,0 +1,1 @@
+{"slug":"fc071665145616d6","names":["ai.tavallio/tavallio-mcp"],"host":"mcp.tavallio.ai","endpoint":"https://mcp.tavallio.ai/functions/v1/tavallio-mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

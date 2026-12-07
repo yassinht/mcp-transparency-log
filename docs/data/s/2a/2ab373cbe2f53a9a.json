@@ -1,0 +1,1 @@
+{"slug":"2ab373cbe2f53a9a","names":["no.tickback/tickback"],"host":"tickback.no","endpoint":"https://tickback.no/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

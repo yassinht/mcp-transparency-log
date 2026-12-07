@@ -1,0 +1,1 @@
+{"slug":"c36fb1c62858a8ec","names":["dev.yoagent/mail"],"host":"api.yoagent.dev","endpoint":"https://api.yoagent.dev/mcp/mail","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

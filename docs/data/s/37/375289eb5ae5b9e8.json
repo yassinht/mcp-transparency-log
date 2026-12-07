@@ -1,0 +1,1 @@
+{"slug":"375289eb5ae5b9e8","names":["com.scrapeguys/mcp"],"host":"api.scrapeguys.com","endpoint":"https://api.scrapeguys.com/mcp","first_seen":"2026-12-07","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"auth_required"}]}

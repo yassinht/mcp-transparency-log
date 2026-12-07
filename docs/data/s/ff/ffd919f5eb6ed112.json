@@ -1,0 +1,1 @@
+{"slug":"ffd919f5eb6ed112","names":["zone.coords/hardiness"],"host":"coords.zone","endpoint":"https://coords.zone/mcp","first_seen":"2026-12-07","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-07","kind":"first_seen","outcome":"protocol_error"}]}
