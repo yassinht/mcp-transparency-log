@@ -1,0 +1,1 @@
+{"slug":"d8536eb800673e9e","names":["io.github.jvondev/magento-scraper-mcp"],"host":"jvon--magento-scraper.apify.actor","endpoint":"https://jvon--magento-scraper.apify.actor/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

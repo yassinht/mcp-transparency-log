@@ -1,0 +1,1 @@
+{"slug":"d738118bfd27e13b","names":["com.cadenzova.decisions/decision-log"],"host":"cadenzova-decisions-api.onrender.com","endpoint":"https://cadenzova-decisions-api.onrender.com/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

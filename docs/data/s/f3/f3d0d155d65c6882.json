@@ -1,0 +1,1 @@
+{"slug":"f3d0d155d65c6882","names":["observer.skipper/skipper-observer"],"host":"skipper.observer","endpoint":"https://skipper.observer/api/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

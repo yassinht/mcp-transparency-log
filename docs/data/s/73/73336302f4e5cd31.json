@@ -1,0 +1,1 @@
+{"slug":"73336302f4e5cd31","names":["com.send-mcp/send-mcp"],"host":"api.send-mcp.com","endpoint":"https://api.send-mcp.com/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

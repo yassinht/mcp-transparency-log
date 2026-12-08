@@ -1,0 +1,1 @@
+{"slug":"44775b7599a86590","names":["com.caelagent/cael"],"host":"backend-production-f9bda.up.railway.app","endpoint":"https://backend-production-f9bda.up.railway.app/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

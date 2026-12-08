@@ -1,0 +1,1 @@
+{"slug":"c3b59ae5e4c8427a","names":["br.com.altivra/altivra-mcp"],"host":"mcp.altivra.com.br","endpoint":"https://mcp.altivra.com.br/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

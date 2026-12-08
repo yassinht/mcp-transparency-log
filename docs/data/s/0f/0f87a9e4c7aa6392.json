@@ -1,0 +1,1 @@
+{"slug":"0f87a9e4c7aa6392","names":["live.factwire.mcp/factwire"],"host":"mcp.factwire.live","endpoint":"https://mcp.factwire.live/mcp/u","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}
