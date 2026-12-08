@@ -1,0 +1,1 @@
+{"slug":"ca7eb27f2fe3507b","names":["com.onzelettres/eu-tenders"],"host":"lectern-tools--eu-tenders-mcp-server.apify.actor","endpoint":"https://lectern-tools--eu-tenders-mcp-server.apify.actor/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

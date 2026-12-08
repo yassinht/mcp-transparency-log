@@ -1,0 +1,1 @@
+{"slug":"0e0d8f18b80f6a71","names":["ai.creationloop/work"],"host":"creationloop.ai","endpoint":"https://creationloop.ai/claim/mcp/agent","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

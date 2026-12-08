@@ -1,0 +1,1 @@
+{"slug":"5451f0e7ff0cf116","names":["io.github.calypso-so/whatsapp-reminders-mcp-server"],"host":"reminders-mcp.calypso.so","endpoint":"https://reminders-mcp.calypso.so/reminders/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

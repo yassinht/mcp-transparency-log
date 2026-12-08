@@ -1,0 +1,1 @@
+{"slug":"9b979805ecb329b8","names":["io.github.shakeelhussainkhan/voxzai"],"host":"api.voxzai.com","endpoint":"https://api.voxzai.com/mcp-server/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

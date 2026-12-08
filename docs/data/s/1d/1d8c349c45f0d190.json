@@ -1,0 +1,1 @@
+{"slug":"1d8c349c45f0d190","names":["io.github.faithdrivencreator/brand-kit-extractor"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=fluidfaith/brand-kit-extractor","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

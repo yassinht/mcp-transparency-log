@@ -1,0 +1,1 @@
+{"slug":"1c8645af63a55e06","names":["in.fasterhost.cloud/connector"],"host":"cloud.fasterhost.in","endpoint":"https://cloud.fasterhost.in/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}

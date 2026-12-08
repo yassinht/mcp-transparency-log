@@ -1,0 +1,1 @@
+{"slug":"8db3b5a379b4b27e","names":["ai.adge/nexus"],"host":"mcp.adge.ai","endpoint":"https://mcp.adge.ai/mcp","first_seen":"2026-12-08","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-08","kind":"first_seen","outcome":"auth_required"}]}
