@@ -1,0 +1,1 @@
+{"slug":"c1352c8e5e876ffa","names":["ai.appcompass/appcompass"],"host":"appcompass.ai","endpoint":"https://appcompass.ai/api/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

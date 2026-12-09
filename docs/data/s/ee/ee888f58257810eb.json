@@ -1,0 +1,1 @@
+{"slug":"ee888f58257810eb","names":["com.sofrosine.agents/gemini"],"host":"agents.sofrosine.com","endpoint":"https://agents.sofrosine.com/mcp/gemini","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

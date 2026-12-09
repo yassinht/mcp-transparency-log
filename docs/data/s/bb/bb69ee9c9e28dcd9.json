@@ -1,0 +1,1 @@
+{"slug":"bb69ee9c9e28dcd9","names":["com.trafficwins/operator"],"host":"api-v3.trafficwins.com","endpoint":"https://api-v3.trafficwins.com/mcp/operator","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}
