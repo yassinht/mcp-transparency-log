@@ -1,0 +1,1 @@
+{"slug":"b0a9c42264400f1d","names":["dk.nordicemergency/vis-a-vis"],"host":"vis-a-vis.nordicemergency.dk","endpoint":"https://vis-a-vis.nordicemergency.dk/api/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

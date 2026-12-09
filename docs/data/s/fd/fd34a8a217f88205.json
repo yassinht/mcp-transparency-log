@@ -1,0 +1,1 @@
+{"slug":"fd34a8a217f88205","names":["br.com.treinanois/tickets"],"host":"tickets.treinanois.com.br","endpoint":"https://tickets.treinanois.com.br/mcp/","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

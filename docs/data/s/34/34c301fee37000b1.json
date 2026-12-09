@@ -1,0 +1,1 @@
+{"slug":"34c301fee37000b1","names":["com.sparkvault/mcp"],"host":"api.sparkvault.com","endpoint":"https://api.sparkvault.com/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

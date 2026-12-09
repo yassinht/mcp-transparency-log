@@ -1,0 +1,1 @@
+{"slug":"f601213c5a5c2755","names":["com.salesteer/salesteer"],"host":"api.salesteer.com","endpoint":"https://api.salesteer.com/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

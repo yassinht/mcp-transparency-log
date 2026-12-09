@@ -1,0 +1,1 @@
+{"slug":"cbd106e6188842f0","names":["ru.normamcp/norma-mcp"],"host":"connector.normamcp.ru","endpoint":"https://connector.normamcp.ru/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

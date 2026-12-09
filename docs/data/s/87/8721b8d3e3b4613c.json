@@ -1,0 +1,1 @@
+{"slug":"8721b8d3e3b4613c","names":["com.air3.mcp.agents/air"],"host":"agents.mcp.air3.com","endpoint":"https://agents.mcp.air3.com/","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}

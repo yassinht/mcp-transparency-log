@@ -1,0 +1,1 @@
+{"slug":"91e8b4e46ca980d1","names":["au.com.foremanapp/foreman"],"host":"app.foremanapp.com.au","endpoint":"https://app.foremanapp.com.au/api/mcp","first_seen":"2026-12-09","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-09","kind":"first_seen","outcome":"auth_required"}]}
