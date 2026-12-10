@@ -1,0 +1,1 @@
+{"slug":"0e0f8f0be87daa7d","names":["com.vamotalent/jobs"],"host":"mcp.vamotalent.ai","endpoint":"https://mcp.vamotalent.ai/mcp/jobs","first_seen":"2026-12-10","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-10","kind":"first_seen","outcome":"auth_required"}]}

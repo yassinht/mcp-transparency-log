@@ -1,0 +1,1 @@
+{"slug":"57976977a74b5fe5","names":["ai.fixture/crm"],"host":"api.fixture.app","endpoint":"https://api.fixture.app/api/mcp","first_seen":"2026-12-10","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-10","kind":"first_seen","outcome":"auth_required"}]}
