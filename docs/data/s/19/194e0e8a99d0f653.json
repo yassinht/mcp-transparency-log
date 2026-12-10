@@ -1,0 +1,1 @@
+{"slug":"194e0e8a99d0f653","names":["io.github.SigNoz/signoz-mcp-server"],"host":"mcp.us.signoz.cloud","endpoint":"https://mcp.us.signoz.cloud/mcp","first_seen":"2026-12-10","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-10","kind":"first_seen","outcome":"auth_required"}]}

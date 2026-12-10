@@ -1,0 +1,1 @@
+{"slug":"3e4095690b31cf73","names":["net.useapi/happywan"],"host":"api.useapi.net","endpoint":"https://api.useapi.net/v1/happywan/mcp","first_seen":"2026-12-10","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-10","kind":"first_seen","outcome":"auth_required"}]}
