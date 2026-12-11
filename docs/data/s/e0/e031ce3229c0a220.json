@@ -1,0 +1,1 @@
+{"slug":"e031ce3229c0a220","names":["io.github.ahebbx/ats-hiring-signals"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?actors=ahe_explore/ats-hiring-signals","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

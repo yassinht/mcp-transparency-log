@@ -1,0 +1,1 @@
+{"slug":"728105572ce9fbed","names":["app.socialgtm/socialgtm"],"host":"socialgtm.app","endpoint":"https://socialgtm.app/api/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

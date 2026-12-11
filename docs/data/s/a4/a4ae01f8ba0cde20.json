@@ -1,0 +1,1 @@
+{"slug":"a4ae01f8ba0cde20","names":["ai.zavus/humanize"],"host":"api.zavus.ai","endpoint":"https://api.zavus.ai/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

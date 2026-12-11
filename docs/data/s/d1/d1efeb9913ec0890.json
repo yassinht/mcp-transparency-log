@@ -1,0 +1,1 @@
+{"slug":"d1efeb9913ec0890","names":["io.github.good-hr/prego"],"host":"api.prego.team","endpoint":"https://api.prego.team/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}
