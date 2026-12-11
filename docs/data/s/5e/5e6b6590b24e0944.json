@@ -1,0 +1,1 @@
+{"slug":"5e6b6590b24e0944","names":["io.supered/mcp"],"host":"app.supered.io","endpoint":"https://app.supered.io/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

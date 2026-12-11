@@ -1,0 +1,1 @@
+{"slug":"54f49c76221ed87e","names":["io.github.capycom-ca/capycom-mcp"],"host":"mcp.capycom.ca","endpoint":"https://mcp.capycom.ca/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"427ea9be0b6b43fe","names":["io.github.monoscope-tech/monoscope"],"host":"api.monoscope.tech","endpoint":"https://api.monoscope.tech/api/v1/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

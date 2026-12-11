@@ -1,0 +1,1 @@
+{"slug":"b0755604815400cc","names":["br.com.salestecnologia/fluxia"],"host":"crm.salestecnologia.com.br","endpoint":"https://crm.salestecnologia.com.br/api/v1/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

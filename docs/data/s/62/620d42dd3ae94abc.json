@@ -1,0 +1,1 @@
+{"slug":"620d42dd3ae94abc","names":["ch.visin.mcp/garmin"],"host":"garmin.mcp.visin.ch","endpoint":"https://garmin.mcp.visin.ch/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}

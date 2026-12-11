@@ -1,0 +1,1 @@
+{"slug":"f84098c20363ced7","names":["io.github.alexvcasillas/supapulse"],"host":"supapulse.app","endpoint":"https://supapulse.app/api/mcp","first_seen":"2026-12-11","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-11","kind":"first_seen","outcome":"auth_required"}]}
