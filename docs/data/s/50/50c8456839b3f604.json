@@ -1,0 +1,1 @@
+{"slug":"50c8456839b3f604","names":["co.daydream/compliance"],"host":"api.daydream.co","endpoint":"https://api.daydream.co/api/v1/mcp/server","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

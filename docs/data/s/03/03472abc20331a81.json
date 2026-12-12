@@ -1,0 +1,1 @@
+{"slug":"03472abc20331a81","names":["io.github.jacob29-droid/us-clinical-trials"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=jacob-droid/clinical-trials-watch","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

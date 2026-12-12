@@ -1,0 +1,1 @@
+{"slug":"b5a05d43f1570b90","names":["com.castorcrm/mcp"],"host":"app.castorcrm.com","endpoint":"https://app.castorcrm.com/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

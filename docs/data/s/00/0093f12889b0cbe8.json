@@ -1,0 +1,1 @@
+{"slug":"0093f12889b0cbe8","names":["eu.northout/business-registrations"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=northout/us-business-registrations,northout/spain-borme-companies","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

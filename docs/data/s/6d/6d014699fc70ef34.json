@@ -1,0 +1,1 @@
+{"slug":"6d014699fc70ef34","names":["com.ringtender/mcp"],"host":"ringtender.com","endpoint":"https://ringtender.com/api/phone/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

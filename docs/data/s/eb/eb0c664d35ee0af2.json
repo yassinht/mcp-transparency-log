@@ -1,0 +1,1 @@
+{"slug":"eb0c664d35ee0af2","names":["io.github.irstefan-ai/serversmtp"],"host":"api.serversmtp.ro","endpoint":"https://api.serversmtp.ro/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

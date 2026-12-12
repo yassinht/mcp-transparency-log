@@ -1,0 +1,1 @@
+{"slug":"61b95ecf16785cda","names":["com.mambabuilt/mcp-kleinanzeigen-listings"],"host":"mcp.mambabuilt.com","endpoint":"https://mcp.mambabuilt.com/kleinanzeigen-listings/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"632e47f2e3409bc5","names":["kr.concat.rail/mcp"],"host":"rail.concat.kr","endpoint":"https://rail.concat.kr/api/portal/v1/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}
