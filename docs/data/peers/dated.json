@@ -4,6 +4,16 @@
  "note": "One entry per distinct nightly copy of data/peers/tool-digests-latest.jsonl, newest first. url is pinned to the commit that first published that copy and never changes; a fetched copy must hash to sha256. date, run, rows and with_digest come from the index.json in the same commit.",
  "nights": [
   {
+   "date": "2026-12-12",
+   "run": "2026-12-12T030124Z",
+   "rows": 64643,
+   "with_digest": 37145,
+   "sha256": "ac5c2471cdfc40a9d321d046998276db5b24ac24b19c6ba96f9f49a467bc05ec",
+   "bytes": 14191339,
+   "commit": "b0790e56817c7f9593d6d3dfc22a72ccbb1904c1",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/b0790e56817c7f9593d6d3dfc22a72ccbb1904c1/docs/data/peers/tool-digests-latest.jsonl"
+  },
+  {
    "date": "2026-12-11",
    "run": "2026-12-11T030955Z",
    "rows": 63380,
