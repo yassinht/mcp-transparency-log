@@ -1,0 +1,1 @@
+{"slug":"9abec824bb5bc7e4","names":["io.github.tenuo-ai/guestpass"],"host":"guest.tenuo.ai","endpoint":"https://guest.tenuo.ai/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

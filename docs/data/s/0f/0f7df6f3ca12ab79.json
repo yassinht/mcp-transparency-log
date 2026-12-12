@@ -1,0 +1,1 @@
+{"slug":"0f7df6f3ca12ab79","names":["news.konfirm/konfirm"],"host":"api.konfirm.news","endpoint":"https://api.konfirm.news/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

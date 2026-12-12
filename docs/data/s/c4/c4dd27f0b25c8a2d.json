@@ -1,0 +1,1 @@
+{"slug":"c4dd27f0b25c8a2d","names":["cz.kompas-znalosti/kompas-znalosti"],"host":"www.kompas-znalosti.cz","endpoint":"https://www.kompas-znalosti.cz/api/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"683af483d4deb3c1","names":["com.mambabuilt/mcp-gtm-signals-aggregator"],"host":"mcp.mambabuilt.com","endpoint":"https://mcp.mambabuilt.com/gtm-signals-aggregator/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

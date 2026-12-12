@@ -1,0 +1,1 @@
+{"slug":"1df2e61c8a7d1866","names":["com.mambabuilt/mcp-agent-brokerage-resolver"],"host":"mcp.mambabuilt.com","endpoint":"https://mcp.mambabuilt.com/agent-brokerage-resolver/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

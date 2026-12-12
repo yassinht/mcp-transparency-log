@@ -1,0 +1,1 @@
+{"slug":"5ed10857e03d9b26","names":["io.github.storewatch-tools/shopify-app-watch"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=fabricable_steel/shopify-app-watch","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

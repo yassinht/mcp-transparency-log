@@ -1,0 +1,1 @@
+{"slug":"71a46e7c5d6ee712","names":["chat.inyour/listing-generator-for-whatnot"],"host":"listing-generator-for-whatnot.inyour.chat","endpoint":"https://listing-generator-for-whatnot.inyour.chat/api/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}

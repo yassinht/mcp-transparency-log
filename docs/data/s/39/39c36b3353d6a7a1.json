@@ -1,0 +1,1 @@
+{"slug":"39c36b3353d6a7a1","names":["com.invoicifyai/invoicifyai-mcp"],"host":"mcp.invoicifyai.com","endpoint":"https://mcp.invoicifyai.com/mcp","first_seen":"2026-12-12","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-12","kind":"first_seen","outcome":"auth_required"}]}
