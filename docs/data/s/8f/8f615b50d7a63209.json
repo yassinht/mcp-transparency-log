@@ -1,0 +1,1 @@
+{"slug":"8f615b50d7a63209","names":["app.universalmcp/rubrik-for-microsoft-365-protection"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/rubrik-for-microsoft-365-protection","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

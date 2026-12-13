@@ -1,0 +1,1 @@
+{"slug":"9f48bc205b6c01d0","names":["io.github.Max-notcom/career-site-jobs"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=parsepoint/career-site-jobs-scraper","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

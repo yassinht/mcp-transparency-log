@@ -1,0 +1,1 @@
+{"slug":"8fd0d2c449b9f478","names":["app.universalmcp/servicetitan"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/servicetitan","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"fdc21ae23197b161","names":["com.deliholic.app/lok-market"],"host":"app.deliholic.com","endpoint":"https://app.deliholic.com/v1/agent/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"94b07e909333a132","names":["com.ailucius/lucius"],"host":"api.ailucius.com","endpoint":"https://api.ailucius.com/api/v1/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"a7e681ac6cf3b058","names":["com.kaiqr/account"],"host":"api.kaiqr.com","endpoint":"https://api.kaiqr.com/mcp/account","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

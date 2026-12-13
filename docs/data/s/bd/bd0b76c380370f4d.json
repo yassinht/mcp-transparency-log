@@ -1,0 +1,1 @@
+{"slug":"bd0b76c380370f4d","names":["ai.kaamos/kaamos-mcp"],"host":"app.kaamos.ai","endpoint":"https://app.kaamos.ai/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"0068a51a48fd0920","names":["net.easymas/easymas"],"host":"api.easymas.net","endpoint":"https://api.easymas.net/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

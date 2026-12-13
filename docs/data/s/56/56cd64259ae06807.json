@@ -1,0 +1,1 @@
+{"slug":"56cd64259ae06807","names":["ai.getpoppy/poppy"],"host":"api.getpoppy.ai","endpoint":"https://api.getpoppy.ai/api/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

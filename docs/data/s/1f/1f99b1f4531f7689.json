@@ -1,0 +1,1 @@
+{"slug":"1f99b1f4531f7689","names":["dev.signalshelf/uptik"],"host":"signalshelf.dev","endpoint":"https://signalshelf.dev/mcp/uptik","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

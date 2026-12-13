@@ -1,0 +1,1 @@
+{"slug":"199cd903070ff0c1","names":["io.github.4c-Advisory/kanta-mcp"],"host":"mcp.kanta.com.my","endpoint":"https://mcp.kanta.com.my/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"c880bc393c71826f","names":["dev.qik/qik"],"host":"api.qik.dev","endpoint":"https://api.qik.dev/directory/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"60ea2373635d6e4e","names":["pl.sellkit/sellkit"],"host":"api.sellkit.pl","endpoint":"https://api.sellkit.pl/v1/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

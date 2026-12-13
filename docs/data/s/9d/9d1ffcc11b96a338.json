@@ -1,0 +1,1 @@
+{"slug":"9d1ffcc11b96a338","names":["it.marinuzzi/ai-intelligence-observatory"],"host":"agente.marinuzzi.it","endpoint":"https://agente.marinuzzi.it/osservatorio/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

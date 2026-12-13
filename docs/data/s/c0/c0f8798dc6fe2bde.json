@@ -1,0 +1,1 @@
+{"slug":"c0f8798dc6fe2bde","names":["com.tensorust/sports-results"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=tensorust/flashscore-scraper,tensorust/flashscore-tennis-scraper","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"4b31f2862bd0f2a9","names":["com.mtheapp/signup"],"host":"www.mtheapp.com","endpoint":"https://www.mtheapp.com/mcp","first_seen":"2026-12-13","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"auth_required"}]}

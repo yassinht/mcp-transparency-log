@@ -1,0 +1,1 @@
+{"slug":"7d897f2e4d7a367d","names":["io.github.jade-pulse7/usdc-payment-verifier"],"host":"fiatdock.com","endpoint":"https://fiatdock.com/s/svc_251694f8-3a90-4a40-b72c-aa050c1b6c4a","first_seen":"2026-12-13","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-13","kind":"first_seen","outcome":"protocol_error"}]}
