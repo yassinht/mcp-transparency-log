@@ -5,4 +5,20 @@
 #
 # A cosignature counts only if its key is listed here. mcpobs verify-checkpoint
 # reads this file, and the nightly job asks every witness in it.
-# Empty until a witness operator agrees to cosign this log.
+#
+# The log was added to the witness network's staging list on 2026-12-10
+# (https://staging.witness-network.org/log-list-100qps-40klogs.1). These are
+# the witnesses that configure that list, per witness-network.org/witness-tables,
+# each with the Ed25519 key its own about page publishes. ML-DSA-44 keys are not
+# listed: this verifier does not check them yet.
+#
+# Mullvad VPN AB -- https://witness.stagemole.eu/about
+witness.stagemole.eu+67f7aea0+BEqSG3yu9YrmcM3BHvQYTxwFj3uSWakQepafafpUqklv https://witness.stagemole.eu
+# Markovian Protocol -- https://witness.markovianprotocol.com/about
+markovianprotocol.com/witness+41b8827f+BJKLl8rBYM0oUxSaWh9rjTldTprEpYj/SWVIGgacA9XC https://witness.markovianprotocol.com
+# Geomys, Navigli staging witness -- https://geomys.org/witness/navigli
+witness.navigli.sunlight.geomys.org+a3e00fe2+BNy/co4C1Hn1p+INwJrfUlgz7W55dSZReusH/GhUhJ/G https://witness.navigli.sunlight.geomys.org
+# TrustFabric, staging -- https://transparency.dev/witnesses/
+staging.witness.transparency.goog/ring-any-bells+2e1a8dc9+BG5JTpLc3FJtwzgh1Uv+Qelz9qeOH2bfWjS1s0s+y4rL https://staging.witness.transparency.goog/ring-any-bells
+# IPng Networks, krabbel staging witness -- https://ipng.ch/s/ct/#witness
+krabbel.ct.ipng.ch+4b10dbd8+BO4sLOtnhktlqMCejDx9C5LDd+/xZxbmBb6BP9ZD2Def https://krabbel.ct.ipng.ch
