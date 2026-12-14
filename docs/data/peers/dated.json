@@ -10,8 +10,8 @@
    "with_digest": 38238,
    "sha256": "ee315d40c17ae275cf945cd6dc1ab7df9d7b08cf9fafffe781c83b674bc894a5",
    "bytes": 14579185,
-   "commit": "cedf6ce951d67455efeb399ec41a1c916f6ac327",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/cedf6ce951d67455efeb399ec41a1c916f6ac327/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "b4d1f38f85b68e6ac28b217e60c71899b8c14cb6",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/b4d1f38f85b68e6ac28b217e60c71899b8c14cb6/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-13",
@@ -20,8 +20,8 @@
    "with_digest": 37655,
    "sha256": "9acbb23e9f7790cfcd7447b0af654760db4a4ec95471a23af2c71c1b7d78347c",
    "bytes": 14378447,
-   "commit": "09f0696b77661a1f470eb113d65fbdefd46fe795",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/09f0696b77661a1f470eb113d65fbdefd46fe795/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "2ebd3638d9b776c4d6587dcbf426c1314206dbbc",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/2ebd3638d9b776c4d6587dcbf426c1314206dbbc/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-12",
@@ -30,8 +30,8 @@
    "with_digest": 37145,
    "sha256": "ac5c2471cdfc40a9d321d046998276db5b24ac24b19c6ba96f9f49a467bc05ec",
    "bytes": 14191339,
-   "commit": "b0790e56817c7f9593d6d3dfc22a72ccbb1904c1",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/b0790e56817c7f9593d6d3dfc22a72ccbb1904c1/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "53fbf3f6048556789dcfe3fae1c47a76f2d8a21f",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/53fbf3f6048556789dcfe3fae1c47a76f2d8a21f/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-11",
@@ -40,8 +40,8 @@
    "with_digest": 36549,
    "sha256": "258976547f9603ef3b6e86515060aacf76a8a24ba45a65f04475b0e98e796659",
    "bytes": 13920469,
-   "commit": "8d73d9ab8b659f141bccaf608f4b7a107700bf9f",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/8d73d9ab8b659f141bccaf608f4b7a107700bf9f/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "86c7b6fc9f468a912fc9d3d384273be49d4030f4",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/86c7b6fc9f468a912fc9d3d384273be49d4030f4/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-10",
@@ -50,8 +50,8 @@
    "with_digest": 36119,
    "sha256": "99c0550f74b9ccd9d6d998f718b3408eb16a8058726be154c11caed8bf1cda8f",
    "bytes": 13728973,
-   "commit": "d074132f9c7a1d9eacc876b2b3eb61e5ef01d4a3",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/d074132f9c7a1d9eacc876b2b3eb61e5ef01d4a3/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "f1539bfc1e3c9f268847e335721b0a64f77c03db",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/f1539bfc1e3c9f268847e335721b0a64f77c03db/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-09",
@@ -60,8 +60,8 @@
    "with_digest": 35690,
    "sha256": "e2f1346924bc57d3b3bf33152ab9e90b4cc785f3ab1b767335e780880b479500",
    "bytes": 13553634,
-   "commit": "c91668d76ed080b4a161469f384e2e2ba53fad53",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/c91668d76ed080b4a161469f384e2e2ba53fad53/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "f7c9188649117bf8bcce212a9661ce7afc60092d",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/f7c9188649117bf8bcce212a9661ce7afc60092d/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-08",
@@ -70,8 +70,8 @@
    "with_digest": 35217,
    "sha256": "9b65076f7ec86ad5e0af2609c8df26c301747777691518b0807b18191caf1254",
    "bytes": 13376283,
-   "commit": "5d1ae5f6b06e58d73357ada3ef2c37a7a4d138ac",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/5d1ae5f6b06e58d73357ada3ef2c37a7a4d138ac/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "a14c88c60c45538904332aeb5e2284cf838c1dae",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/a14c88c60c45538904332aeb5e2284cf838c1dae/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-07",
@@ -80,8 +80,8 @@
    "with_digest": 34788,
    "sha256": "f1ac89573526cf9a16740120415fcf02c0500f143fb664cd8e283bbec6b240b9",
    "bytes": 13210726,
-   "commit": "7aa2009f3f291a95b317703c38540202aeb289aa",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/7aa2009f3f291a95b317703c38540202aeb289aa/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "467a44882b6f3d0398d95bd76ee43f90394f948b",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/467a44882b6f3d0398d95bd76ee43f90394f948b/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-06",
@@ -90,8 +90,8 @@
    "with_digest": 34456,
    "sha256": "9ecd3309d72dd8d9ebbe97f5a234252d42afadd3d503be4f931bbcde38594922",
    "bytes": 13031652,
-   "commit": "4f0798abfc5a45613085f48d2cd1f644456c4aca",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/4f0798abfc5a45613085f48d2cd1f644456c4aca/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "4669f5f74f8d03a2f594aa9eea406cdd6c30ef55",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/4669f5f74f8d03a2f594aa9eea406cdd6c30ef55/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-05",
@@ -100,8 +100,8 @@
    "with_digest": 34166,
    "sha256": "5c2dafbdfcbb1cf285386a19ad638cc8ffd754b3ef198db911f68236999d2d4d",
    "bytes": 12870294,
-   "commit": "ae0dc992f3f95605373eac3c9007b310c9cf8ac5",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/ae0dc992f3f95605373eac3c9007b310c9cf8ac5/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "ecfbdb48b1a3572ecd567beaa688f63982d4ea16",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/ecfbdb48b1a3572ecd567beaa688f63982d4ea16/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
    "with_digest": 33810,
    "sha256": "7f53a77ef49f86b398e3fa090edd6a245f520e869840ac43dc532839f80cc094",
    "bytes": 12698043,
-   "commit": "214a54ba0f9ee93dd2a13bf6929842f405d62cb8",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/214a54ba0f9ee93dd2a13bf6929842f405d62cb8/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "80712548b8a05fc4f7c463b9c308722d944ba263",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/80712548b8a05fc4f7c463b9c308722d944ba263/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-03",
@@ -120,8 +120,8 @@
    "with_digest": 33325,
    "sha256": "6299d9b47963fca2c18f28cf015fc5773c432c668897b48e7a59006ed825bfd7",
    "bytes": 12498496,
-   "commit": "68a8dd87d1155782fa70af47e0954527fef8db5d",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/68a8dd87d1155782fa70af47e0954527fef8db5d/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "2737963452187702c0bba506f88d820763b54824",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/2737963452187702c0bba506f88d820763b54824/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-12-01",
@@ -130,8 +130,8 @@
    "with_digest": 32528,
    "sha256": "1d764e6528f10e08dc6fb9d3dfaa4bdb6850c321f85a7fef476fdc0edace20f0",
    "bytes": 10271016,
-   "commit": "669d92795faf5fba8a1ff8baca66d1dabd4d22fe",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/669d92795faf5fba8a1ff8baca66d1dabd4d22fe/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "14e4243d8f6f4e99d05f3aa0d3621e6bf44eedf7",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/14e4243d8f6f4e99d05f3aa0d3621e6bf44eedf7/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-30",
@@ -140,8 +140,8 @@
    "with_digest": 31930,
    "sha256": "e27e4271727caa1b0793820afeaa08d1c1d776ab7e6dd7c815f01012ae9cfc31",
    "bytes": 10089610,
-   "commit": "58c5fed379bbca1906c08b2224cdee44ec95093b",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/58c5fed379bbca1906c08b2224cdee44ec95093b/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "b510feeef06d38822549f16778b5441c3ac1f06a",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/b510feeef06d38822549f16778b5441c3ac1f06a/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-29",
@@ -150,8 +150,8 @@
    "with_digest": 31498,
    "sha256": "972c8118785298d670f084645054ac8cc1a6110d86f08867b4b7b44786b153ab",
    "bytes": 9964854,
-   "commit": "9dc6279eaee788d2b4fed68b92b96e28f87bf4dc",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/9dc6279eaee788d2b4fed68b92b96e28f87bf4dc/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "305684b279b62d4f9689db64d07c012ff37834c6",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/305684b279b62d4f9689db64d07c012ff37834c6/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-28",
@@ -160,8 +160,8 @@
    "with_digest": 31207,
    "sha256": "00d8834790de1fbd368d9890bc252817d6423a04097e48bc2fbe9fb1ba9da918",
    "bytes": 9860099,
-   "commit": "a3b70c9699395ece007a5b7698d707111f812b43",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/a3b70c9699395ece007a5b7698d707111f812b43/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "d695d9333c7a7c2e08e6ba5a399f3d09cea254b5",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/d695d9333c7a7c2e08e6ba5a399f3d09cea254b5/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-27",
@@ -170,8 +170,8 @@
    "with_digest": 30868,
    "sha256": "a406c4f9db213db8b2070b4fa24695635d2aaaa1962ed4fee191a62dac0930fb",
    "bytes": 9740347,
-   "commit": "07207e3ff30bf9f88e610aaf5250394518a48213",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/07207e3ff30bf9f88e610aaf5250394518a48213/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "30f3a8fb1bb4783a5f7456e8cb0a1d498113b856",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/30f3a8fb1bb4783a5f7456e8cb0a1d498113b856/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-26",
@@ -180,8 +180,8 @@
    "with_digest": 30356,
    "sha256": "91961eda65c4b680a72165b0ceaf1c0d49ef66c26cad83336b7428234fba092a",
    "bytes": 9592749,
-   "commit": "c67286e4f51c3358debd5d2b6972c81144ea0559",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/c67286e4f51c3358debd5d2b6972c81144ea0559/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "926a1918612969b1f6bdbef0348b2053a1fc8179",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/926a1918612969b1f6bdbef0348b2053a1fc8179/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-25",
@@ -190,8 +190,8 @@
    "with_digest": 29764,
    "sha256": "aee6f0a19f8fa705d8de89081d3ed94ace0e79c6e24340b3a18e77f07c7934d7",
    "bytes": 9405832,
-   "commit": "0fe6668ee00f70084de2bd487eccd8aea3547236",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/0fe6668ee00f70084de2bd487eccd8aea3547236/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "ad63cc8ce9ae6975905de739edc8a2d5fceb4572",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/ad63cc8ce9ae6975905de739edc8a2d5fceb4572/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-24",
@@ -200,8 +200,8 @@
    "with_digest": 29406,
    "sha256": "b2b5fceec573dfb498012c14852bf288c44f8544845a36aa6029f716cedf755d",
    "bytes": 9287935,
-   "commit": "bea9d91d60db36f543c06cb07b741b61f2d0dacd",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/bea9d91d60db36f543c06cb07b741b61f2d0dacd/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "d6f3c409f662d4dd51245e621f92e910f5ceafed",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/d6f3c409f662d4dd51245e621f92e910f5ceafed/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-23",
@@ -210,8 +210,8 @@
    "with_digest": 28701,
    "sha256": "387bf1672058a6b1239aab2983e3e6a1ce8a7d300dd8f9acfd94adca79672cc2",
    "bytes": 9108417,
-   "commit": "5a33a044bf2ef7209749bb4787f88ba0200c489c",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/5a33a044bf2ef7209749bb4787f88ba0200c489c/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "ce4c9a7f85385c069d46d0ba9a6603bd5340651d",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/ce4c9a7f85385c069d46d0ba9a6603bd5340651d/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-22",
@@ -220,8 +220,8 @@
    "with_digest": 28430,
    "sha256": "74b02b3bbbe3d67a7c3d4e6508eb8bc7c5b7a7145d4024921000f5fe38a2716f",
    "bytes": 9027328,
-   "commit": "520bf0bdcd20c0bd06ec9c7cbf586241877b3b35",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/520bf0bdcd20c0bd06ec9c7cbf586241877b3b35/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "8d438ae2f1b02c68321e9a339cf6ba6d9fc92ed8",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/8d438ae2f1b02c68321e9a339cf6ba6d9fc92ed8/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-21",
@@ -230,8 +230,8 @@
    "with_digest": 28176,
    "sha256": "723c0af5b31d1240714195f8b3c942b961302739ef9145d4a6253541283b6d8f",
    "bytes": 8940525,
-   "commit": "8a34f2962ce0768c0f2a16d40c8f24be347da3fd",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/8a34f2962ce0768c0f2a16d40c8f24be347da3fd/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "2fb67471cec4aa67d00444800307f58ad87d94d8",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/2fb67471cec4aa67d00444800307f58ad87d94d8/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-20",
@@ -240,8 +240,8 @@
    "with_digest": 27874,
    "sha256": "8f5d9764b40f331e8bb96442fb64ee3438cbbe2e13d6c183acece36dd7d866a9",
    "bytes": 8823915,
-   "commit": "4d38bd91dee0efbe0ac351a11901fdcd2ad65be1",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/4d38bd91dee0efbe0ac351a11901fdcd2ad65be1/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "fbd3f27a2ff48a9e07f257da7c5e101badcb25eb",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/fbd3f27a2ff48a9e07f257da7c5e101badcb25eb/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-19",
@@ -250,8 +250,8 @@
    "with_digest": 27464,
    "sha256": "5fcd22df878a5ff57079b6f3bd83df2c2f0e46bd939fa0be6fccd98cdfbd4cf7",
    "bytes": 8681676,
-   "commit": "ecf5dcb67addf43a1b20f3c7146dbc2e57a27755",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/ecf5dcb67addf43a1b20f3c7146dbc2e57a27755/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "0aeafeff15d5fc3348da36f99cd318dd5d782e17",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/0aeafeff15d5fc3348da36f99cd318dd5d782e17/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-18",
@@ -260,8 +260,8 @@
    "with_digest": 24797,
    "sha256": "7c1759e3024d30dd7228575f5b75d59480bfd43b0bab1c1faa4cc928693d514b",
    "bytes": 8501971,
-   "commit": "88564cccc38c737928fb66d6e1c3e56cec26a3be",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/88564cccc38c737928fb66d6e1c3e56cec26a3be/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "e40a278533d19c4396254eb940031c4b6962b95b",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/e40a278533d19c4396254eb940031c4b6962b95b/docs/data/peers/tool-digests-latest.jsonl"
   },
   {
    "date": "2026-11-17",
@@ -270,8 +270,8 @@
    "with_digest": 26911,
    "sha256": "d529eda2658adb3c3b4372d9501833198b57696628e2641287a22c6b864469e1",
    "bytes": 8468220,
-   "commit": "4b28233c1b0ccb70f14cfe81cce9732a8d9476a7",
-   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/4b28233c1b0ccb70f14cfe81cce9732a8d9476a7/docs/data/peers/tool-digests-latest.jsonl"
+   "commit": "9a2744a9ef6187053090a2de7f541efc2800cddf",
+   "url": "https://raw.githubusercontent.com/yassinht/mcp-transparency-log/9a2744a9ef6187053090a2de7f541efc2800cddf/docs/data/peers/tool-digests-latest.jsonl"
   }
  ]
 }
