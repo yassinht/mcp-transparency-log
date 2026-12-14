@@ -1,0 +1,1 @@
+{"slug":"02697a6b8accdfb2","names":["com.zilapi/zilapi"],"host":"api.zilapi.com","endpoint":"https://api.zilapi.com/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

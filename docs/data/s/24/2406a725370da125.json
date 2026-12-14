@@ -1,0 +1,1 @@
+{"slug":"2406a725370da125","names":["com.blitframe/mcp","com.codeartworks/blitframe"],"host":"api.blitframe.com","endpoint":"https://api.blitframe.com/mcp","first_seen":"2026-12-14","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"protocol_error"}]}

@@ -1,0 +1,1 @@
+{"slug":"0a9caa43b6a540ff","names":["com.commentwatchdog/commentwatchdog"],"host":"app.commentwatchdog.com","endpoint":"https://app.commentwatchdog.com/api/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

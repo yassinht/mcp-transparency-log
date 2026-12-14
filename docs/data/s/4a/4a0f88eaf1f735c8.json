@@ -1,0 +1,1 @@
+{"slug":"4a0f88eaf1f735c8","names":["com.secondsight-trading/secondsight"],"host":"api.secondsight-trading.com","endpoint":"https://api.secondsight-trading.com/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

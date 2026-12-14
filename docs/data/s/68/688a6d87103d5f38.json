@@ -1,0 +1,1 @@
+{"slug":"688a6d87103d5f38","names":["ai.agentpublish/agentpublish"],"host":"agentpublish.ai","endpoint":"https://agentpublish.ai/api/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

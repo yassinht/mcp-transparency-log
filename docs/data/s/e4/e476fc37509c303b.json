@@ -1,0 +1,1 @@
+{"slug":"e476fc37509c303b","names":["io.github.vladharl/crumb"],"host":"crumb-app.localhostlabs.net","endpoint":"https://crumb-app.localhostlabs.net/api/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

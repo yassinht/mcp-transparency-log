@@ -1,0 +1,1 @@
+{"slug":"f920267d47f43223","names":["com.ransomware-tracker.api/vendor-risk-gate-apify"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=dragonseye/composite-vendor-risk-gate","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

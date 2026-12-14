@@ -1,0 +1,1 @@
+{"slug":"05a5fd77051efbde","names":["io.github.tuan10208-prog/ats-hiring-signals-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=aurelia-labs/ats-hiring-signals-mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d9d80c2585e91a48","names":["ai.jampa.jampa-api/jampa"],"host":"jampa-api.jampa.ai","endpoint":"https://jampa-api.jampa.ai/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

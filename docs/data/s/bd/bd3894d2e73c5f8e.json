@@ -1,0 +1,1 @@
+{"slug":"bd3894d2e73c5f8e","names":["com.scrapemole/amazon"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=scrapemole/amazon-product-scraper,scrapemole/amazon-bestsellers-scraper","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

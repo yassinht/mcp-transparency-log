@@ -1,0 +1,1 @@
+{"slug":"1351f6778b471211","names":["io.github.fluencelabs/fluence-inference"],"host":"api.fluence.cloud","endpoint":"https://api.fluence.cloud/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

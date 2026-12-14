@@ -1,0 +1,1 @@
+{"slug":"ce1c8ebf405ca2b1","names":["com.spyglassbeacon/server"],"host":"spyglassbeacon.com","endpoint":"https://spyglassbeacon.com/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

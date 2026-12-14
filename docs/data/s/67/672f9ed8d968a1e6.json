@@ -1,0 +1,1 @@
+{"slug":"672f9ed8d968a1e6","names":["com.techno-rocky/rocky-regi"],"host":"regi.techno-rocky.com","endpoint":"https://regi.techno-rocky.com/api/v1/mcp","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}

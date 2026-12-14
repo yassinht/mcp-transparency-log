@@ -1,0 +1,1 @@
+{"slug":"40d1630c06bac81d","names":["io.github.allengoldon/api-changelog-breaking-monitor"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?actors=devpulse_labs/api-changelog-breaking-monitor","first_seen":"2026-12-14","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-14","kind":"first_seen","outcome":"auth_required"}]}
