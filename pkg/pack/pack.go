@@ -31,7 +31,12 @@ import (
 	"github.com/yassinht/mcp-transparency-log/pkg/severity"
 )
 
-const Format = "surfacelog-evidence/v1"
+// Format names the pack layout. Packs written before 2026-12-14 carry the
+// earlier name and still verify.
+const (
+	Format       = "mcp-transparency-log/evidence/v1"
+	legacyFormat = "surfacelog-evidence/v1"
+)
 
 type Pack struct {
 	Format      string               `json:"format"`
@@ -164,7 +169,7 @@ func Verify(p *Pack, opt Options) *evidence.Report {
 			rep.Failed++
 		}
 	}
-	if p.Format != Format {
+	if p.Format != Format && p.Format != legacyFormat {
 		add("format", p.Format, false, "this build understands "+Format)
 		return rep
 	}
