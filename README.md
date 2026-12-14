@@ -56,7 +56,7 @@ Running since 2026-08-30, unattended.
 | 2 | RFC 6962 Merkle log, signed tree heads, verify CLI | done |
 | 3 | Public static site and published leaf hashes | done |
 | 3b | A history page and badges per server; `mcp.lock` and the GitHub Action; the rule scan | done, 2026-11-17 |
-| 4 | Witnesses and cross-checks with independent observers | started: nightly peer list published, see [Related work](#related-work) |
+| 4 | Witnesses and cross-checks with independent observers | started: five staging witnesses cosign nightly since 2026-12-14 ([Witnesses](#witnesses)); nightly peer list cross-checked by HISTOR, see [Related work](#related-work) |
 
 **79 nightly censuses as of 2026-11-17, one night missed (2026-11-08), 2,169,622 observations in the tree.** On the last night 45,490 endpoints were probed and 27,096 of them enumerated a tool list without credentials. A systemd timer fetches the registry, probes every endpoint, archives the raw bytes, appends to the tree, signs a head, publishes it and regenerates the site, with no human in the loop. The registry grew from 16,305 declared endpoints on 2026-09-07 to 45,490; the crawl has kept up.
 
@@ -254,7 +254,7 @@ The tree stops the operator from rewriting history in place. It does not stop th
 mcpobs verify-checkpoint
 ```
 
-That checks the log signature, finds the signed head that names the same tree, and checks every cosignature against the witness list. Until a witness is listed, checkpoints carry the log's own signature only.
+That checks the log signature, finds the signed head that names the same tree, and checks every cosignature against the witness list. Since 2026-12-14 the log is on the [witness network](https://witness-network.org/)'s staging list, and the five witnesses that configure that list cosign each night's checkpoint: Mullvad, Markovian Protocol, Geomys, TrustFabric and IPng Networks. Each one is listed in `heads/witnesses` under the key its own about page publishes. Checkpoints before that date carry the log's own signature only.
 
 ### What verification does not establish
 
