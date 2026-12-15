@@ -1,0 +1,1 @@
+{"slug":"368874c6643206bd","names":["com.tensorust/coding-agent-memory","com.tensorust/corescout-team"],"host":"scout.tensorust.com","endpoint":"https://scout.tensorust.com/api/scout/mcp/oauth","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

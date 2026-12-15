@@ -1,0 +1,1 @@
+{"slug":"751ffe8d0821e8f2","names":["com.tensorust/restricted-parties","com.tensorust/sanctions-screening"],"host":"feed.tensorust.com","endpoint":"https://feed.tensorust.com/mcp/oauth","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

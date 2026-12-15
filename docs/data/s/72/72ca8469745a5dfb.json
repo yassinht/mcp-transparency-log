@@ -1,0 +1,1 @@
+{"slug":"72ca8469745a5dfb","names":["io.github.Metraskeld/quote-intelligence"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=hushed_saddlebag/metraskeld-quote-intelligence","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

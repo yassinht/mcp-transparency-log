@@ -1,0 +1,1 @@
+{"slug":"6feda3c7df71fdcf","names":["io.github.DeveloperLook/bundlewise-crm"],"host":"crm.bundlewise.app","endpoint":"https://crm.bundlewise.app/backend/api/v1/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

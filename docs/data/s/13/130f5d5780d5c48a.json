@@ -1,0 +1,1 @@
+{"slug":"130f5d5780d5c48a","names":["io.github.whoisgloom/ats-jobs-mcp"],"host":"neverbreak--ats-jobs-scraper.apify.actor","endpoint":"https://neverbreak--ats-jobs-scraper.apify.actor/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

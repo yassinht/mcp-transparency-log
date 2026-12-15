@@ -1,0 +1,1 @@
+{"slug":"3a133c2511350af0","names":["com.tensorust/llm-budget","com.tensorust/llm-budget-pro"],"host":"budget.tensorust.com","endpoint":"https://budget.tensorust.com/api/budget/mcp/oauth","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

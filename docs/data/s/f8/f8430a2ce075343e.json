@@ -1,0 +1,1 @@
+{"slug":"f8430a2ce075343e","names":["com.tensorust/llm-api-prices","com.tensorust/llm-prices"],"host":"prices.tensorust.com","endpoint":"https://prices.tensorust.com/mcp/oauth","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

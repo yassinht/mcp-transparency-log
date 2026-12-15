@@ -1,0 +1,1 @@
+{"slug":"ed89a768d7de2234","names":["trade.whistle/whistle"],"host":"api.whistle.trade","endpoint":"https://api.whistle.trade/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

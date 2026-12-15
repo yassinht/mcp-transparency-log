@@ -1,0 +1,1 @@
+{"slug":"5b4af8f25830e71d","names":["io.github.eugene-kyrychenko/zapit"],"host":"zapit.work","endpoint":"https://zapit.work/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

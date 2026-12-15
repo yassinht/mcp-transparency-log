@@ -1,0 +1,1 @@
+{"slug":"65fdee2928df54d9","names":["ai.wizardwatcher/account"],"host":"mcp.wizardwatcher.ai","endpoint":"https://mcp.wizardwatcher.ai/account","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

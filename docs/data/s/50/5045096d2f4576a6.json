@@ -1,0 +1,1 @@
+{"slug":"5045096d2f4576a6","names":["ai.signalto/signalto"],"host":"mcp.signalto.ai","endpoint":"https://mcp.signalto.ai/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

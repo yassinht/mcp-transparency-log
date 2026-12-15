@@ -1,0 +1,1 @@
+{"slug":"ebc805e2ecd4746f","names":["dev.relevan/relevan"],"host":"api.relevan.dev","endpoint":"https://api.relevan.dev/v1/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

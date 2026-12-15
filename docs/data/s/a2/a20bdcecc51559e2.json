@@ -1,0 +1,1 @@
+{"slug":"a20bdcecc51559e2","names":["de.zugferd-bereit/zugferd-bereit"],"host":"zugferd-bereit.de","endpoint":"https://zugferd-bereit.de/api/mcp/oauth","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

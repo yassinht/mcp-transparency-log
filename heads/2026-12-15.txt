@@ -1,0 +1,5 @@
+mcp-observatory/v1
+size 3735679
+root 1Py189oIBeSNO/QoIoh4Ac6s3u3jkAvsg53UG2p7RJs=
+time 2026-12-15T04:06:15Z
+sig  F2mdOLjiIi5tBvdkVypQg8O3gjShZJjg+cRC4yq0cLIFH3S48jjFvMPWz+RDWT/mFystcU+IoVS7zHhHt7chDg==

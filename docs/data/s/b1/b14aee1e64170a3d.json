@@ -1,0 +1,1 @@
+{"slug":"b14aee1e64170a3d","names":["com.neeto/neetodesk"],"host":"connect.neetodesk.com","endpoint":"https://connect.neetodesk.com/mcp/messages","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

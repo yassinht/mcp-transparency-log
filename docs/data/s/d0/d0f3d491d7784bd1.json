@@ -1,0 +1,1 @@
+{"slug":"d0f3d491d7784bd1","names":["com.elara-cortex.write/elara-writer"],"host":"write.elara-cortex.com","endpoint":"https://write.elara-cortex.com/_api/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"313ce682c51fb7fe","names":["com.neeto/neetoinvoice"],"host":"connect.neetoinvoice.com","endpoint":"https://connect.neetoinvoice.com/mcp/messages","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}

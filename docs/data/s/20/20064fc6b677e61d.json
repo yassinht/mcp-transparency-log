@@ -1,0 +1,1 @@
+{"slug":"20064fc6b677e61d","names":["co.adbanana/adbanana"],"host":"api.adbanana.co","endpoint":"https://api.adbanana.co/v1/mcp","first_seen":"2026-12-15","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-15","kind":"first_seen","outcome":"auth_required"}]}
