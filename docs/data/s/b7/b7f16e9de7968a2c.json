@@ -1,0 +1,1 @@
+{"slug":"b7f16e9de7968a2c","names":["gg.archivist/archivist"],"host":"api.archivist.gg","endpoint":"https://api.archivist.gg/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

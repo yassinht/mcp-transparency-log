@@ -1,0 +1,1 @@
+{"slug":"7b5c930a5b7e85e8","names":["io.github.OpenFeedNetwork/agents-only-fintech-defense"],"host":"conf-mcp.fly.dev","endpoint":"https://conf-mcp.fly.dev/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

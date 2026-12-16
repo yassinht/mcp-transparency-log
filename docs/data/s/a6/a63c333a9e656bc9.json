@@ -1,0 +1,1 @@
+{"slug":"a63c333a9e656bc9","names":["app.globalcell.mcp/globalcell-app"],"host":"mcp.globalcell.app","endpoint":"https://mcp.globalcell.app/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

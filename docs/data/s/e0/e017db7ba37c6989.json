@@ -1,0 +1,1 @@
+{"slug":"e017db7ba37c6989","names":["dev.tesseract/office"],"host":"app.tesseract.dev","endpoint":"https://app.tesseract.dev/api/core/tesseract/mcp/office","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

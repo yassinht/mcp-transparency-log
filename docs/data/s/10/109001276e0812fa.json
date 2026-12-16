@@ -1,0 +1,1 @@
+{"slug":"109001276e0812fa","names":["dev.studio001/coupang-korea-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=fetch-actor-details,studio001/coupang-search-detail-pro-api","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

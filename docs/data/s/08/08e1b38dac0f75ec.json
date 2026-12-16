@@ -1,0 +1,1 @@
+{"slug":"08e1b38dac0f75ec","names":["app.universalmcp/soti-one-platform-cloud"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/soti-one-platform-cloud","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

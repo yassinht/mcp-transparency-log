@@ -1,0 +1,1 @@
+{"slug":"d5949ce679cd0ea6","names":["io.github.viznetai/cutflare"],"host":"api.cutflare.com","endpoint":"https://api.cutflare.com/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

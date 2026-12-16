@@ -1,0 +1,1 @@
+{"slug":"0fc547dcf274f7aa","names":["ai.hanakoi/hanakoi"],"host":"api.hanakoi.ai","endpoint":"https://api.hanakoi.ai/api/v1/mcp/registry","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"1c4b0530b0cf0c90","names":["com.credplatform/cred-data"],"host":"mcp.credplatform.com","endpoint":"https://mcp.credplatform.com/servers/dead6584b96445209b1f1b444a8b642b/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

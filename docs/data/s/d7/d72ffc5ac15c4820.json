@@ -1,0 +1,1 @@
+{"slug":"d72ffc5ac15c4820","names":["dev.kanoon/kanoon"],"host":"api.kanoon.dev","endpoint":"https://api.kanoon.dev/mcp","first_seen":"2026-12-16","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"protocol_error"}]}

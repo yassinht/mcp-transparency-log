@@ -1,0 +1,1 @@
+{"slug":"3af27d0f0d7ecf3d","names":["app.universalmcp/superoffice"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/superoffice","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

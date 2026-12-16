@@ -1,0 +1,1 @@
+{"slug":"1c2381e5a26774a2","names":["com.argenfields/argenfields"],"host":"www.argenfields.com","endpoint":"https://www.argenfields.com/api/mcp","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}

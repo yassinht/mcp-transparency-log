@@ -1,0 +1,1 @@
+{"slug":"0ce00536f68581c1","names":["app.universalmcp/applovin"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/applovin","first_seen":"2026-12-16","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-16","kind":"first_seen","outcome":"auth_required"}]}
