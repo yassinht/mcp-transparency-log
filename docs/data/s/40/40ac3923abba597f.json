@@ -1,0 +1,1 @@
+{"slug":"40ac3923abba597f","names":["dev.kloakd/mcp"],"host":"mcp.kloakd.dev","endpoint":"https://mcp.kloakd.dev/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"781426856d92933d","names":["io.github.A79-ai/ampup-memory"],"host":"memory-api.ampup.ai","endpoint":"https://memory-api.ampup.ai/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

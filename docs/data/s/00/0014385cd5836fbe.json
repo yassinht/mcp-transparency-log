@@ -1,0 +1,1 @@
+{"slug":"0014385cd5836fbe","names":["io.fastforex/fastforex-mcp"],"host":"mcp.fastforex.io","endpoint":"https://mcp.fastforex.io/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

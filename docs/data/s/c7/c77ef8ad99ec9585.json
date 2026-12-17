@@ -1,0 +1,1 @@
+{"slug":"c77ef8ad99ec9585","names":["ai.elson/elson"],"host":"app.elson.ai","endpoint":"https://app.elson.ai/api/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

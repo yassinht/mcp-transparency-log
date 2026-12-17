@@ -1,0 +1,1 @@
+{"slug":"3443cb7e138f287c","names":["uk.co.dealbrief/dealbrief"],"host":"api.dealbrief.co.uk","endpoint":"https://api.dealbrief.co.uk/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

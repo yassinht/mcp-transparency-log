@@ -1,0 +1,1 @@
+{"slug":"9f371bfa2c4b1e99","names":["io.github.wulfcare/audio-video-transcriber"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=wulfcare/ai-audio-video-transcriber","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

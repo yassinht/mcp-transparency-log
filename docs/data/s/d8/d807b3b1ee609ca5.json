@@ -1,0 +1,1 @@
+{"slug":"d807b3b1ee609ca5","names":["br.com.welltrainer/personal-trainer"],"host":"api.welltrainer.com.br","endpoint":"https://api.welltrainer.com.br/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

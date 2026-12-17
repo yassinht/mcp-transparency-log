@@ -1,0 +1,1 @@
+{"slug":"9b4311f722d9052e","names":["de.agentruf/agentruf"],"host":"api.agentruf.de","endpoint":"https://api.agentruf.de/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

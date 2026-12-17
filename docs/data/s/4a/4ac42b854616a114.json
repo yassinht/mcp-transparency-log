@@ -1,0 +1,1 @@
+{"slug":"4ac42b854616a114","names":["com.stopfakeclicks.api/google-ads-reports"],"host":"api.stopfakeclicks.com","endpoint":"https://api.stopfakeclicks.com/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d108da348e01b701","names":["io.github.hireamyai/amy"],"host":"app.hireamy.ai","endpoint":"https://app.hireamy.ai/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"90003ee4b4c8bd02","names":["com.foliac/foliac"],"host":"api.foliac.com","endpoint":"https://api.foliac.com/mcp","first_seen":"2026-12-17","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-17","kind":"first_seen","outcome":"auth_required"}]}
