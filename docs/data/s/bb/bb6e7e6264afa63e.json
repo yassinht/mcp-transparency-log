@@ -1,0 +1,1 @@
+{"slug":"bb6e7e6264afa63e","names":["io.github.Super-Amplify/super-amplify"],"host":"superamplify.com","endpoint":"https://superamplify.com/api/agent/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

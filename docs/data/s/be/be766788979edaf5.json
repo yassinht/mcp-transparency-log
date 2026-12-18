@@ -1,0 +1,1 @@
+{"slug":"be766788979edaf5","names":["ai.treasuryflow/treasuryflow"],"host":"app.treasuryflow.ai","endpoint":"https://app.treasuryflow.ai/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

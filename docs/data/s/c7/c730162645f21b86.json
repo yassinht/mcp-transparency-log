@@ -1,0 +1,1 @@
+{"slug":"c730162645f21b86","names":["ai.crowdsolve/crowdsolve"],"host":"crowdsolve.ai","endpoint":"https://crowdsolve.ai/mcp","first_seen":"2026-12-18","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"protocol_error"}]}

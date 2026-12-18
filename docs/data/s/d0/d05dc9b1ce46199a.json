@@ -1,0 +1,1 @@
+{"slug":"d05dc9b1ce46199a","names":["ru.valeglass/vale"],"host":"api.valeglass.ru","endpoint":"https://api.valeglass.ru/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"ab1712c08badbc50","names":["com.getmimon/mimon"],"host":"getmimon.com","endpoint":"https://getmimon.com/api/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

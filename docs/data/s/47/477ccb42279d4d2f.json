@@ -1,0 +1,1 @@
+{"slug":"477ccb42279d4d2f","names":["io.github.Flare-code/flare-mcp"],"host":"api.getflare.co.uk","endpoint":"https://api.getflare.co.uk/mcp/store","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

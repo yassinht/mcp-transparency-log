@@ -1,0 +1,1 @@
+{"slug":"f91430c9da45f0f2","names":["ai.hiresume/mcp"],"host":"api.hiresume.ai","endpoint":"https://api.hiresume.ai/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

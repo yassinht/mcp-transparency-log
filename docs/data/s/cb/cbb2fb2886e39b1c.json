@@ -1,0 +1,1 @@
+{"slug":"cbb2fb2886e39b1c","names":["io.github.serenido/flipkart-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=serenido/flipkart-scraper","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

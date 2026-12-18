@@ -1,0 +1,1 @@
+{"slug":"feb0fa9e8e635488","names":["tax.decide/decide-tax"],"host":"mcp.decide.tax","endpoint":"https://mcp.decide.tax/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

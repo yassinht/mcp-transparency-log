@@ -1,0 +1,1 @@
+{"slug":"036b1cda99bb9aec","names":["com.hesiodholdings/workhorse"],"host":"workhorse-v2.vercel.app","endpoint":"https://workhorse-v2.vercel.app/api/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

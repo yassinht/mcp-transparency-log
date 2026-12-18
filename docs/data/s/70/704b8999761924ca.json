@@ -1,0 +1,1 @@
+{"slug":"704b8999761924ca","names":["br.com.agencia100/conector"],"host":"api.agencia100.com.br","endpoint":"https://api.agencia100.com.br/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

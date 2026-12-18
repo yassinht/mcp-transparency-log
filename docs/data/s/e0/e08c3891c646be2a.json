@@ -1,0 +1,1 @@
+{"slug":"e08c3891c646be2a","names":["cz.uredniradar/uredni-radar"],"host":"api.uredniradar.cz","endpoint":"https://api.uredniradar.cz/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

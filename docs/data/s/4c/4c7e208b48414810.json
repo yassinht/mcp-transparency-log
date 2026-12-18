@@ -1,0 +1,1 @@
+{"slug":"4c7e208b48414810","names":["io.github.Jonathanvwersch/open-academy"],"host":"app.openacademy.dev","endpoint":"https://app.openacademy.dev/api/mcp/study","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

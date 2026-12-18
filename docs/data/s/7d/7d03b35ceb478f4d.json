@@ -1,0 +1,1 @@
+{"slug":"7d03b35ceb478f4d","names":["io.github.benthepythondev00/public-holidays-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=benthepythondev/public-holidays-scraper","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

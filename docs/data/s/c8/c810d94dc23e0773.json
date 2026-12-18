@@ -1,0 +1,1 @@
+{"slug":"c810d94dc23e0773","names":["com.pagespool/playwright"],"host":"api.pagespool.com","endpoint":"https://api.pagespool.com/mcp/playwright/","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

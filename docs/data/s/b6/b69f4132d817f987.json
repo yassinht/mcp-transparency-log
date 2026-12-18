@@ -1,0 +1,1 @@
+{"slug":"b69f4132d817f987","names":["com.usetato/tato"],"host":"app.usetato.com","endpoint":"https://app.usetato.com/api/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

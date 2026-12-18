@@ -1,0 +1,1 @@
+{"slug":"6a00334c494e3b78","names":["io.github.benthepythondev00/usgs-water-data-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=benthepythondev/usgs-water-data-scraper","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

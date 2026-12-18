@@ -1,0 +1,1 @@
+{"slug":"da70efed376b9b92","names":["io.devprism/mcp"],"host":"app.devprism.io","endpoint":"https://app.devprism.io/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}

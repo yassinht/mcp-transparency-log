@@ -1,0 +1,1 @@
+{"slug":"89e982db6d8e87cc","names":["com.decanaria/canaria"],"host":"api.decanaria.com","endpoint":"https://api.decanaria.com/mcp","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"auth_required"}]}
