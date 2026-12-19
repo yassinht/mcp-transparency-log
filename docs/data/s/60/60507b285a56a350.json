@@ -1,0 +1,1 @@
+{"slug":"60507b285a56a350","names":["com.inbox-ia.ia/host-account"],"host":"ia.inbox-ia.com","endpoint":"https://ia.inbox-ia.com/mcp","first_seen":"2026-12-19","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-19","kind":"first_seen","outcome":"auth_required"}]}

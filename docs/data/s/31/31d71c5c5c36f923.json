@@ -1,0 +1,1 @@
+{"slug":"31d71c5c5c36f923","names":["com.surfe/mcp"],"host":"mcp.surfe.com","endpoint":"https://mcp.surfe.com/v2/mcp","first_seen":"2026-12-19","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-19","kind":"first_seen","outcome":"auth_required"}]}

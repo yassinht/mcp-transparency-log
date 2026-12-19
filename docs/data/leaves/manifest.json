@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "size": 3944763,
-  "root": "sLJ1RcBW1fQC/7ms258VhSUIjK3l5E6md4Rs4Xr1tGY=",
+  "size": 4016575,
+  "root": "2ehgwkvOyfzAD2u94sOxWOW2CZaiha4CMJTCXP4TJF4=",
   "runs": [
     {
       "run": "2026-08-30T091258Z",
@@ -662,6 +662,12 @@
       "first_leaf": 3873973,
       "leaves": 70790,
       "file": "2026-12-18T030554Z.bin"
+    },
+    {
+      "run": "2026-12-19T030537Z",
+      "first_leaf": 3944763,
+      "leaves": 71812,
+      "file": "2026-12-19T030537Z.bin"
     }
   ]
 }

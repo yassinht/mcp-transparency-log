@@ -1,0 +1,1 @@
+{"slug":"adad4a790f7374e4","names":["com.betterstacks/stacks"],"host":"app.betterstacks.com","endpoint":"https://app.betterstacks.com/api/mcp","first_seen":"2026-12-19","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-19","kind":"first_seen","outcome":"auth_required"}]}

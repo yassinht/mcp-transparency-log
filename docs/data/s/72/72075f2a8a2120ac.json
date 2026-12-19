@@ -1,0 +1,1 @@
+{"slug":"72075f2a8a2120ac","names":["info.crossea/ide-on"],"host":"hub.crossea.info","endpoint":"https://hub.crossea.info/v1/ide-on/mcp","first_seen":"2026-12-19","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-19","kind":"first_seen","outcome":"auth_required"}]}

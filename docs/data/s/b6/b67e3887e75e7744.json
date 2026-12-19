@@ -1,1 +1,1 @@
-{"slug":"b67e3887e75e7744","names":["ai.dos/law"],"host":"api.dos.ai","endpoint":"https://api.dos.ai/mcp/law","first_seen":"2026-12-18","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"protocol_error"}]}
+{"slug":"b67e3887e75e7744","names":["ai.dos/law"],"host":"api.dos.ai","endpoint":"https://api.dos.ai/mcp/law","first_seen":"2026-12-18","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-18","kind":"first_seen","outcome":"protocol_error"}]}

@@ -1,0 +1,1 @@
+{"slug":"87b20df4156bc546","names":["live.autoclipper/clips"],"host":"api.autoclipper.live","endpoint":"https://api.autoclipper.live/integrations/clips/mcp","first_seen":"2026-12-19","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-19","kind":"first_seen","outcome":"auth_required"}]}
