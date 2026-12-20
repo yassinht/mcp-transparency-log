@@ -1,0 +1,1 @@
+{"slug":"af6fcd5d51e66313","names":["io.github.josem/matgoat"],"host":"app.matgoat.com","endpoint":"https://app.matgoat.com/mcp","first_seen":"2026-12-20","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-20","kind":"first_seen","outcome":"auth_required"}]}

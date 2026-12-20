@@ -1,0 +1,1 @@
+{"slug":"eb68a591d078d105","names":["com.socialrows/linkedin-scraper-mcp"],"host":"mcp.socialrows.com","endpoint":"https://mcp.socialrows.com/linkedin","first_seen":"2026-12-20","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-20","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"ea6bb7e887f2230e","names":["com.resyncsecrets/resync"],"host":"app.resyncsecrets.com","endpoint":"https://app.resyncsecrets.com/api/mcp","first_seen":"2026-12-20","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-20","kind":"first_seen","outcome":"auth_required"}]}
