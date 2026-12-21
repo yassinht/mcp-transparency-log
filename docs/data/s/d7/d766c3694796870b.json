@@ -1,0 +1,1 @@
+{"slug":"d766c3694796870b","names":["com.jobboardawards/mcp-owner"],"host":"jobboardawards.com","endpoint":"https://jobboardawards.com/mcp/owner","first_seen":"2026-12-21","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"auth_required"}]}

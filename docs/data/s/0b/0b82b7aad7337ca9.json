@@ -1,0 +1,1 @@
+{"slug":"0b82b7aad7337ca9","names":["com.unitcostlab.api/brand-channel-price-gap"],"host":"api.unitcostlab.com","endpoint":"https://api.unitcostlab.com/mcp/brand-channel-price-gap","first_seen":"2026-12-21","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"protocol_error"}]}

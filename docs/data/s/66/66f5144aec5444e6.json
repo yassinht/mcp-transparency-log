@@ -1,0 +1,1 @@
+{"slug":"66f5144aec5444e6","names":["com.unitcostlab.api/llm-model-cost-quality-router"],"host":"api.unitcostlab.com","endpoint":"https://api.unitcostlab.com/mcp/recipes/llm-model-cost-quality-router","first_seen":"2026-12-21","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"protocol_error"}]}

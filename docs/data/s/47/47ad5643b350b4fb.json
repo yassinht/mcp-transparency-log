@@ -1,0 +1,1 @@
+{"slug":"47ad5643b350b4fb","names":["com.resort-intelligence/mcp"],"host":"mcp.resort-intelligence.com","endpoint":"https://mcp.resort-intelligence.com/mcp/v1","first_seen":"2026-12-21","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"auth_required"}]}

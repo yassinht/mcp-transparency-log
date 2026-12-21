@@ -1,0 +1,1 @@
+{"slug":"a76a95beeceb73c4","names":["ro.easycheck/easycheck"],"host":"easycheck.ro","endpoint":"https://easycheck.ro/mcp","first_seen":"2026-12-21","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"auth_required"}]}

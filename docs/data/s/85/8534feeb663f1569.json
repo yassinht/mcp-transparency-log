@@ -1,0 +1,1 @@
+{"slug":"8534feeb663f1569","names":["com.unitcostlab.api/job-board-verify"],"host":"api.unitcostlab.com","endpoint":"https://api.unitcostlab.com/mcp/job-board-verify","first_seen":"2026-12-21","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"protocol_error"}]}

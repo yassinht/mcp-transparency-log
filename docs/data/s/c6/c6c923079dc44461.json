@@ -1,0 +1,1 @@
+{"slug":"c6c923079dc44461","names":["io.github.techkar1m/scanify"],"host":"mcp.scanify.to","endpoint":"https://mcp.scanify.to/account","first_seen":"2026-12-21","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-21","kind":"first_seen","outcome":"auth_required"}]}
