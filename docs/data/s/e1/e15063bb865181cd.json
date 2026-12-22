@@ -1,0 +1,1 @@
+{"slug":"e15063bb865181cd","names":["com.microsoft/powerbi-authoring-remote"],"host":"api.fabric.microsoft.com","endpoint":"https://api.fabric.microsoft.com/v1/mcp/powerbi/authoring","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

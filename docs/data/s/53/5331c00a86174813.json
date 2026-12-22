@@ -1,0 +1,1 @@
+{"slug":"5331c00a86174813","names":["com.fundedops/metatrader"],"host":"api.fundedops.com","endpoint":"https://api.fundedops.com/v1/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

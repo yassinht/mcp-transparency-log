@@ -1,0 +1,1 @@
+{"slug":"70e780cd0ce24cdc","names":["com.clearauditops/tech-ai-ats-jobs-mcp"],"host":"coldbanana--tech-ai-ats-jobs-mcp.apify.actor","endpoint":"https://coldbanana--tech-ai-ats-jobs-mcp.apify.actor/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d2fe488d4f7347ce","names":["fr.newswatch/newswatch"],"host":"newswatch.fr","endpoint":"https://newswatch.fr/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

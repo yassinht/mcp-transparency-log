@@ -1,0 +1,1 @@
+{"slug":"a3c92efbf177c421","names":["io.github.kaitencloud/kaiten"],"host":"app.kaiten.sh","endpoint":"https://app.kaiten.sh/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"443091ef34153600","names":["com.convosight/aria-mcp"],"host":"www.convosight.com","endpoint":"https://www.convosight.com/tools/sandbox/api/test/v1/mcp","first_seen":"2026-12-22","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"protocol_error"}]}

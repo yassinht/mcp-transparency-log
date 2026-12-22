@@ -1,0 +1,1 @@
+{"slug":"ac11d68ead2e412a","names":["com.zenkumo/conecta"],"host":"www.zenkumo.com","endpoint":"https://www.zenkumo.com/api/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

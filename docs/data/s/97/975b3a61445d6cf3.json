@@ -1,0 +1,1 @@
+{"slug":"975b3a61445d6cf3","names":["ru.smmly/smmly"],"host":"smmly.ru","endpoint":"https://smmly.ru/api/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

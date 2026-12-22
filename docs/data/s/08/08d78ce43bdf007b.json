@@ -1,0 +1,1 @@
+{"slug":"08d78ce43bdf007b","names":["io.github.inflow-digital/amc"],"host":"amc.inflow.com.tw","endpoint":"https://amc.inflow.com.tw/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

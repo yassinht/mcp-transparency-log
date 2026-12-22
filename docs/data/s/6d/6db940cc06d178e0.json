@@ -1,0 +1,1 @@
+{"slug":"6db940cc06d178e0","names":["com.antiwebslop/antiwebslop"],"host":"antiwebslop.com","endpoint":"https://antiwebslop.com/api/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d9c8493f2ea02a38","names":["br.com.nferapido/conector"],"host":"api.nferapido.com.br","endpoint":"https://api.nferapido.com.br/mcp","first_seen":"2026-12-22","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-22","kind":"first_seen","outcome":"auth_required"}]}
