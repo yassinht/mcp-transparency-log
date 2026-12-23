@@ -1,0 +1,1 @@
+{"slug":"75697f22b8aab69f","names":["io.github.rcarloc/ats-jobs-delta-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=accommodating_fuel/ats-jobs-delta-scraper","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

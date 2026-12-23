@@ -1,0 +1,1 @@
+{"slug":"0437562600fd3083","names":["com.yonderhop/yonderhop"],"host":"www.yonderhop.com","endpoint":"https://www.yonderhop.com/api/mcp/trips","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

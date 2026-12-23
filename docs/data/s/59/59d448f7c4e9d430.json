@@ -1,0 +1,1 @@
+{"slug":"59d448f7c4e9d430","names":["app.universalmcp/rightworks-connect-iq"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/rightworks-connect-iq","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"7b6986d4e87cba92","names":["io.github.8hats/checkup-mcp"],"host":"app.8hats.ai","endpoint":"https://app.8hats.ai/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"f4e0f7aecc63770f","names":["io.scrapenow/scrapenow"],"host":"mcp.scrapenow.io","endpoint":"https://mcp.scrapenow.io/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

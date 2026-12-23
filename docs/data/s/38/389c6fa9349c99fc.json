@@ -1,0 +1,1 @@
+{"slug":"389c6fa9349c99fc","names":["io.github.SimplexSpA/simplex-mcp"],"host":"mcp.simplex.spa","endpoint":"https://mcp.simplex.spa/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

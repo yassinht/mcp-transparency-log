@@ -1,0 +1,1 @@
+{"slug":"4eef6c5aaf847d65","names":["io.github.Maffiay/label-docuforge-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?actors=recallradar-hq/label-docuforge-zpl-pdf","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

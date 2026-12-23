@@ -1,0 +1,1 @@
+{"slug":"888fc4c08bded0ea","names":["io.stockdrifts/mcp"],"host":"mcp.stockdrifts.io","endpoint":"https://mcp.stockdrifts.io/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

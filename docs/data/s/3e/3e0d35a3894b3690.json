@@ -1,0 +1,1 @@
+{"slug":"3e0d35a3894b3690","names":["io.github.talonicdev/talonic-mcp"],"host":"mcp.talonic.com","endpoint":"https://mcp.talonic.com/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

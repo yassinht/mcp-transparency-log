@@ -1,0 +1,1 @@
+{"slug":"5fefbbaea775e761","names":["ai.lightreel/lightreel"],"host":"api.lightreel.ai","endpoint":"https://api.lightreel.ai/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

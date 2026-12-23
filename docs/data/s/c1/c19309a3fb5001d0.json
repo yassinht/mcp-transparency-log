@@ -1,0 +1,1 @@
+{"slug":"c19309a3fb5001d0","names":["com.hotelzify/ucp-lodging"],"host":"mcp.hotelzify.com","endpoint":"https://mcp.hotelzify.com/ucp/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

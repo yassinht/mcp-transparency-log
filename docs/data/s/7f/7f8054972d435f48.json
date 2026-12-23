@@ -1,0 +1,1 @@
+{"slug":"7f8054972d435f48","names":["com.moderalist/lists"],"host":"api.moderalist.com","endpoint":"https://api.moderalist.com/v1/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

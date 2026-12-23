@@ -1,0 +1,1 @@
+{"slug":"a7d2a5e0a85b652d","names":["app.universalmcp/monday-com"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/monday-com","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

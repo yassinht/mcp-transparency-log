@@ -1,0 +1,1 @@
+{"slug":"385e33f0c7a90c2e","names":["uk.me.zenith/website-audits"],"host":"zenith.me.uk","endpoint":"https://zenith.me.uk/api/customer-mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

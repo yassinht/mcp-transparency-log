@@ -1,0 +1,1 @@
+{"slug":"88fb3a79103d1543","names":["org.beaconhosting/beacon"],"host":"www.beaconhosting.org","endpoint":"https://www.beaconhosting.org/api/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

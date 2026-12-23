@@ -1,0 +1,1 @@
+{"slug":"6a092447379d4c45","names":["com.shieldfinancial/shield"],"host":"api.shieldfinancial.com","endpoint":"https://api.shieldfinancial.com/mcp","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

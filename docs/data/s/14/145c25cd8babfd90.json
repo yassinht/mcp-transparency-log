@@ -1,0 +1,1 @@
+{"slug":"145c25cd8babfd90","names":["com.agentsgym/agentsgym"],"host":"app.agentsgym.com","endpoint":"https://app.agentsgym.com/mcp?toolsets=all","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

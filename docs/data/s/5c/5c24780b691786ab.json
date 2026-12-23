@@ -1,0 +1,1 @@
+{"slug":"5c24780b691786ab","names":["app.universalmcp/outbrain"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/outbrain","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}

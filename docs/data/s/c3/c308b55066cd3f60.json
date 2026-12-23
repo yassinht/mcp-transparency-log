@@ -1,0 +1,1 @@
+{"slug":"c308b55066cd3f60","names":["app.universalmcp/airtable"],"host":"api.universalmcp.app","endpoint":"https://api.universalmcp.app/mcp/airtable","first_seen":"2026-12-23","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-23","kind":"first_seen","outcome":"auth_required"}]}
