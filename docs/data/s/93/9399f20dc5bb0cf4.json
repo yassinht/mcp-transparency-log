@@ -1,0 +1,1 @@
+{"slug":"9399f20dc5bb0cf4","names":["agency.synapsea/ads"],"host":"mcp.ads.synapsea.agency","endpoint":"https://mcp.ads.synapsea.agency/mcp/analytics","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

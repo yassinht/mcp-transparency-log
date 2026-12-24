@@ -1,0 +1,1 @@
+{"slug":"3851ae607df3ddd1","names":["app.sonumly/sonumly"],"host":"sonumly.app","endpoint":"https://sonumly.app/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

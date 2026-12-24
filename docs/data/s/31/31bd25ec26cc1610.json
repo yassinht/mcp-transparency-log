@@ -1,0 +1,1 @@
+{"slug":"31bd25ec26cc1610","names":["com.heatgpu/eam"],"host":"mcpworks.heatgpu.com","endpoint":"https://mcpworks.heatgpu.com/s/eam/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

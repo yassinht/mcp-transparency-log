@@ -1,0 +1,1 @@
+{"slug":"11acd996ab867d36","names":["com.scoreriver/cs2"],"host":"api.scoreriver.com","endpoint":"https://api.scoreriver.com/mcp/public","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

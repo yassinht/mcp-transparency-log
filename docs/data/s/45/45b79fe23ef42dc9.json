@@ -1,0 +1,1 @@
+{"slug":"45b79fe23ef42dc9","names":["app.changelore/changelore"],"host":"api.changelore.app","endpoint":"https://api.changelore.app/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"20377ce699fc3c8f","names":["com.dbshifts/airlock"],"host":"dbshifts.com","endpoint":"https://dbshifts.com/api/v1/agent-gateways/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"0e16b023366d36f9","names":["ai.cvil/deepchart"],"host":"mcp.cvil.ai","endpoint":"https://mcp.cvil.ai/mcp/oauth","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

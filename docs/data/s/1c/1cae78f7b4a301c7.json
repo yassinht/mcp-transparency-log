@@ -1,0 +1,1 @@
+{"slug":"1cae78f7b4a301c7","names":["so.figment/apple-connect"],"host":"figment.so","endpoint":"https://figment.so/api/icloud/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

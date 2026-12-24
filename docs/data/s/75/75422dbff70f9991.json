@@ -1,0 +1,1 @@
+{"slug":"75422dbff70f9991","names":["vision.artefact/desk"],"host":"api.desk.artefact.vision","endpoint":"https://api.desk.artefact.vision/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

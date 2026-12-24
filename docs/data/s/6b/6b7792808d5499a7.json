@@ -1,0 +1,1 @@
+{"slug":"6b7792808d5499a7","names":["ai.magisterial/magisterial"],"host":"api.magisterial.ai","endpoint":"https://api.magisterial.ai/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

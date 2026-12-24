@@ -1,0 +1,1 @@
+{"slug":"f45097a900740c8d","names":["com.heatgpu/verify"],"host":"mcpworks.heatgpu.com","endpoint":"https://mcpworks.heatgpu.com/s/verify/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

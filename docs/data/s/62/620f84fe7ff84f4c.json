@@ -1,0 +1,1 @@
+{"slug":"620f84fe7ff84f4c","names":["com.tensorust/first-client"],"host":"firstclient.tensorust.com","endpoint":"https://firstclient.tensorust.com/mcp/oauth","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

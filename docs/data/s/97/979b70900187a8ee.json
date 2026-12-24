@@ -1,0 +1,1 @@
+{"slug":"979b70900187a8ee","names":["app.starplan/starplan"],"host":"www.starplan.app","endpoint":"https://www.starplan.app/api/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

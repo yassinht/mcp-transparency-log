@@ -1,0 +1,1 @@
+{"slug":"3d228abc4dfdf34f","names":["com.heatgpu/jp-billing"],"host":"mcpworks.heatgpu.com","endpoint":"https://mcpworks.heatgpu.com/s/jp_billing/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

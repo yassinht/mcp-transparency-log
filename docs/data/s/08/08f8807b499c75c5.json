@@ -1,0 +1,1 @@
+{"slug":"08f8807b499c75c5","names":["io.github.Shoomaii/prediction-markets-arb"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=shoomaii/prediction-markets-arb","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

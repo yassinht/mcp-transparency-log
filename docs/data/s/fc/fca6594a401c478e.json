@@ -1,0 +1,1 @@
+{"slug":"fca6594a401c478e","names":["ai.liquidinference/liquid"],"host":"router.inference.architect.co","endpoint":"https://router.inference.architect.co/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

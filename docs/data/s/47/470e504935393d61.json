@@ -1,0 +1,1 @@
+{"slug":"470e504935393d61","names":["info.3ta/hotels"],"host":"api.3ta.info","endpoint":"https://api.3ta.info/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

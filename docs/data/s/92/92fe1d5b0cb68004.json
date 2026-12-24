@@ -1,0 +1,1 @@
+{"slug":"92fe1d5b0cb68004","names":["sh.surge.forge-data/google-maps-zip-territory-monitor"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=forge-data/google-maps-leads-scraper","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"9b16bea22ab3dd7e","names":["com.mcpstamp.www/openfda-drugsfda-approvals"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=zovo-one/openfda-drugsfda-approvals-mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

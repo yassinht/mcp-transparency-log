@@ -1,0 +1,1 @@
+{"slug":"90d5e9e28ed01eea","names":["app.sportsapi/sportsapi"],"host":"mcp.sportsapi.app","endpoint":"https://mcp.sportsapi.app/","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

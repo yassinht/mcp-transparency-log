@@ -1,0 +1,1 @@
+{"slug":"aacee81b96fa6003","names":["br.app.propostaai/proposta-ai"],"host":"propostaai.app.br","endpoint":"https://propostaai.app.br/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

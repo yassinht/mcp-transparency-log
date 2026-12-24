@@ -1,0 +1,1 @@
+{"slug":"53aacf24a6739ef1","names":["io.github.oneguo-boop/lukaslabs-vibe-security-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"d9ec6b14751d3f9a","names":["store.web-app/store"],"host":"web-app.store","endpoint":"https://web-app.store/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

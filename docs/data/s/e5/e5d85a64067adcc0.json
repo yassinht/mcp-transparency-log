@@ -1,0 +1,1 @@
+{"slug":"e5d85a64067adcc0","names":["io.github.ImpulseHosting/impulsemail-mcp"],"host":"mcp.impulsemail.io","endpoint":"https://mcp.impulsemail.io/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}

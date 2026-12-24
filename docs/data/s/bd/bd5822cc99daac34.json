@@ -1,0 +1,1 @@
+{"slug":"bd5822cc99daac34","names":["store.operium.villa-tax/villatax"],"host":"villa-tax.operium.store","endpoint":"https://villa-tax.operium.store/api/mcp","first_seen":"2026-12-24","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-24","kind":"first_seen","outcome":"auth_required"}]}
