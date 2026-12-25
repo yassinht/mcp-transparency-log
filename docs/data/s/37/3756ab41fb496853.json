@@ -1,0 +1,1 @@
+{"slug":"3756ab41fb496853","names":["app.arrigo/esim"],"host":"mcp.arrigo.app","endpoint":"https://mcp.arrigo.app/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

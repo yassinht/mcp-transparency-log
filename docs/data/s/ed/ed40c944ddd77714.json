@@ -1,0 +1,1 @@
+{"slug":"ed40c944ddd77714","names":["ai.talkgen/talkgenai"],"host":"app.talkgen.ai","endpoint":"https://app.talkgen.ai/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

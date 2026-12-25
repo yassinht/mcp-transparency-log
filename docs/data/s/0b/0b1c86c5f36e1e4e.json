@@ -1,0 +1,1 @@
+{"slug":"0b1c86c5f36e1e4e","names":["io.trustfirm/trustfirm"],"host":"mcp.trustfirm.io","endpoint":"https://mcp.trustfirm.io/account","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

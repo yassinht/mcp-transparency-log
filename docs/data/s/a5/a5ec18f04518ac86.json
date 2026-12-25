@@ -1,0 +1,1 @@
+{"slug":"a5ec18f04518ac86","names":["ai.asientos/asientos"],"host":"asientos.ai","endpoint":"https://asientos.ai/mcp/","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

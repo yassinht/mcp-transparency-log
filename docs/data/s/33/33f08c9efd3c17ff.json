@@ -1,0 +1,1 @@
+{"slug":"33f08c9efd3c17ff","names":["com.replugd/replugd"],"host":"app.replugd.com","endpoint":"https://app.replugd.com/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

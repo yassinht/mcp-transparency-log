@@ -1,0 +1,1 @@
+{"slug":"0b98b333ad51a650","names":["com.bridgetownresearch/bridget"],"host":"bridget.teamroom.ai","endpoint":"https://bridget.teamroom.ai/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

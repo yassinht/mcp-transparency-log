@@ -1,0 +1,1 @@
+{"slug":"4227ad96e3184a9d","names":["app.mindhold/mindhold"],"host":"api.mindhold.app","endpoint":"https://api.mindhold.app/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"70c9d64800fe7f00","names":["com.shipthisbox/shipping"],"host":"shipthisbox.com","endpoint":"https://shipthisbox.com/mcp/account","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}

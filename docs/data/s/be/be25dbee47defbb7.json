@@ -1,0 +1,1 @@
+{"slug":"be25dbee47defbb7","names":["io.nevue/analytics"],"host":"api.nevue.io","endpoint":"https://api.nevue.io/api/v1/public/mcp","first_seen":"2026-12-25","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-25","kind":"first_seen","outcome":"auth_required"}]}
