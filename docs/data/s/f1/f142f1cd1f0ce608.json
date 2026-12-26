@@ -1,0 +1,1 @@
+{"slug":"f142f1cd1f0ce608","names":["app.apick/bank-shinhan"],"host":"apick.app","endpoint":"https://apick.app/mcp/bank-shinhan","first_seen":"2026-12-26","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"protocol_error"}]}

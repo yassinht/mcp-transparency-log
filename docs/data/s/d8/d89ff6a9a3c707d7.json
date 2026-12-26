@@ -1,0 +1,1 @@
+{"slug":"d89ff6a9a3c707d7","names":["app.autogr/autograpp"],"host":"autogr.app","endpoint":"https://autogr.app/api/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

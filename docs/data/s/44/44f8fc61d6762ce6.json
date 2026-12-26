@@ -1,0 +1,1 @@
+{"slug":"44f8fc61d6762ce6","names":["com.grainql/analytics"],"host":"www.grainql.com","endpoint":"https://www.grainql.com/api/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

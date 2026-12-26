@@ -1,0 +1,1 @@
+{"slug":"93a05cf83c403c2d","names":["com.getzell/zell"],"host":"api.getzell.com","endpoint":"https://api.getzell.com/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

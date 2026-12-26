@@ -1,0 +1,1 @@
+{"slug":"0e0f87d2789f38d4","names":["com.pagespool/gnuplot"],"host":"api.pagespool.com","endpoint":"https://api.pagespool.com/mcp/gnuplot/","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"df3c47dea1c7191b","names":["com.chartrades/crypto-liquidation-heatmap-hyperliquid-wallets"],"host":"api.chartrades.com","endpoint":"https://api.chartrades.com/claude-mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"883c72b0d424c491","names":["ai.bookplease/book-please"],"host":"bookplease.ai","endpoint":"https://bookplease.ai/api/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

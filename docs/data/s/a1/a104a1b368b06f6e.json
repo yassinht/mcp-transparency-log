@@ -1,0 +1,1 @@
+{"slug":"a104a1b368b06f6e","names":["dk.firmacvr/cvr"],"host":"firmacvr.dk","endpoint":"https://firmacvr.dk/api/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

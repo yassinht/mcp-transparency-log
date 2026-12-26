@@ -1,0 +1,1 @@
+{"slug":"f0a6bce03c358fa3","names":["ai.stockmarketagent/research"],"host":"api.stockmarketagent.ai","endpoint":"https://api.stockmarketagent.ai/api/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

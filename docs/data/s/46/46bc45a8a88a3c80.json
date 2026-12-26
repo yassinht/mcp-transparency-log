@@ -1,0 +1,1 @@
+{"slug":"46bc45a8a88a3c80","names":["trade.spicy/mcp"],"host":"spicy.trade","endpoint":"https://spicy.trade/mcp/tastytrade","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"7e43c38959553e18","names":["app.apick/bank-nh"],"host":"apick.app","endpoint":"https://apick.app/mcp/bank-nh","first_seen":"2026-12-26","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"protocol_error"}]}

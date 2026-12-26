@@ -1,0 +1,1 @@
+{"slug":"332616f4bf713d0f","names":["com.envelane/email"],"host":"api.envelane.dev","endpoint":"https://api.envelane.dev/v1/mcp","first_seen":"2026-12-26","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"auth_required"}]}

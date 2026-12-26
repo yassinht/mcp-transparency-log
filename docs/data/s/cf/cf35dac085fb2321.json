@@ -1,0 +1,1 @@
+{"slug":"cf35dac085fb2321","names":["app.apick/bank-kb"],"host":"apick.app","endpoint":"https://apick.app/mcp/bank-kb","first_seen":"2026-12-26","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-26","kind":"first_seen","outcome":"protocol_error"}]}
