@@ -1,0 +1,1 @@
+{"slug":"82ec6930bcb81f0a","names":["io.github.jmeitz-claw/spreadsheet-pdf-qa-verifier"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=balmy_carving/spreadsheet-pdf-qa-verifier","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

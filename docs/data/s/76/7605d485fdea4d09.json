@@ -1,0 +1,1 @@
+{"slug":"7605d485fdea4d09","names":["ai.bylayer/bylayer-dwg"],"host":"api.bylayer.ai","endpoint":"https://api.bylayer.ai/mcp","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"2531d47c97e1d361","names":["io.github.1powergrey/sios-gano-connector"],"host":"mcp.ganosite.site","endpoint":"https://mcp.ganosite.site/intelligence/mcp","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

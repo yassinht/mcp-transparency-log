@@ -1,0 +1,1 @@
+{"slug":"10efd68187c49774","names":["ai.songpilot/game-audio"],"host":"app.songpilot.ai","endpoint":"https://app.songpilot.ai/agents/mcp/game-audio","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

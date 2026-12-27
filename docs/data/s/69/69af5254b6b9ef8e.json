@@ -1,0 +1,1 @@
+{"slug":"69af5254b6b9ef8e","names":["com.getclausediff/clausediff"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?actors=ninjanobody/clausediff","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

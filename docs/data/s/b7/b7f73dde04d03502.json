@@ -1,0 +1,1 @@
+{"slug":"b7f73dde04d03502","names":["com.cadtofilm/ats-jobs-search"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=cad_to_film/jobs-search","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

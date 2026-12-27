@@ -1,0 +1,1 @@
+{"slug":"05917ea0f2ce2cd7","names":["io.patchgate/patchgate-owner"],"host":"patchgate.io","endpoint":"https://patchgate.io/mcp/owner","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

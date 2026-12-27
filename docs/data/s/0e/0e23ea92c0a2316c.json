@@ -1,0 +1,1 @@
+{"slug":"0e23ea92c0a2316c","names":["com.bannercanner/mcp"],"host":"app.bannercanner.com","endpoint":"https://app.bannercanner.com/mcp","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

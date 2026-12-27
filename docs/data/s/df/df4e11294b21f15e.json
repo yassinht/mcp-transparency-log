@@ -1,0 +1,1 @@
+{"slug":"df4e11294b21f15e","names":["com.speedvitals/mcp"],"host":"api.speedvitals.com","endpoint":"https://api.speedvitals.com/v1/mcp","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}

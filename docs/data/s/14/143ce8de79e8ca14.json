@@ -1,0 +1,1 @@
+{"slug":"143ce8de79e8ca14","names":["ai.crabtalk/mcp"],"host":"mcp.crabtalk.ai","endpoint":"https://mcp.crabtalk.ai","first_seen":"2026-12-27","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-27","kind":"first_seen","outcome":"auth_required"}]}
