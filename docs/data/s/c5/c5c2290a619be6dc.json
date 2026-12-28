@@ -1,0 +1,1 @@
+{"slug":"c5c2290a619be6dc","names":["ae.wiro/wiro"],"host":"app.wiro.ae","endpoint":"https://app.wiro.ae/wapi/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"da677ec16c82b250","names":["run.trailia/trailia-coach"],"host":"tnbaeaxelgrgmitizjjk.supabase.co","endpoint":"https://tnbaeaxelgrgmitizjjk.supabase.co/functions/v1/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

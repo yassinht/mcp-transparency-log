@@ -1,0 +1,1 @@
+{"slug":"8760c7f5ae0abd3c","names":["ninja.seen.mcp/seen"],"host":"mcp.seen.ninja","endpoint":"https://mcp.seen.ninja/api/mcp/v1/seen","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"79a349d945f8d3f5","names":["ai.meetzy.app/crm"],"host":"app.meetzy.ai","endpoint":"https://app.meetzy.ai/api/mcp/crm","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

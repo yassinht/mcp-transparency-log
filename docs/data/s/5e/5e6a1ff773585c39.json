@@ -1,0 +1,1 @@
+{"slug":"5e6a1ff773585c39","names":["com.sentrama/sentrama"],"host":"api.sentrama.com","endpoint":"https://api.sentrama.com/mcp/leads","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

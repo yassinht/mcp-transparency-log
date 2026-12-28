@@ -1,0 +1,1 @@
+{"slug":"dcb8a9e56842c405","names":["app.gadgetpush/gadgetpush"],"host":"gadgetpush.app","endpoint":"https://gadgetpush.app/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

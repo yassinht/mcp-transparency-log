@@ -1,0 +1,1 @@
+{"slug":"c639ff85f4071801","names":["dev.hopop/live-tracker"],"host":"hopop.dev","endpoint":"https://hopop.dev/sb/functions/v1/mcp?product=tracking","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

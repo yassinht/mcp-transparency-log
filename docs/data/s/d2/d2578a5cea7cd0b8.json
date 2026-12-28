@@ -1,0 +1,1 @@
+{"slug":"d2578a5cea7cd0b8","names":["ai.associatepro/associatepro"],"host":"app.associatepro.ai","endpoint":"https://app.associatepro.ai/ci/plugin/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

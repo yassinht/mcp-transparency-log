@@ -1,0 +1,1 @@
+{"slug":"a4f4650e3d31fabc","names":["io.github.jmeitz-claw/voi-experiment-planner"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=balmy_carving/pptx-visual-layout-qa-verifier","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

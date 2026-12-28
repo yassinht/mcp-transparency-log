@@ -1,0 +1,1 @@
+{"slug":"714874f7fb03476d","names":["com.tappgo/tapp"],"host":"app.tappgo.com","endpoint":"https://app.tappgo.com/api/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}

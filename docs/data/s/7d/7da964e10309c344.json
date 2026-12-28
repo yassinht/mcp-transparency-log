@@ -1,0 +1,1 @@
+{"slug":"7da964e10309c344","names":["app.getdayleaf/dayleaf"],"host":"date-jotter-production.up.railway.app","endpoint":"https://date-jotter-production.up.railway.app/mcp","first_seen":"2026-12-28","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-28","kind":"first_seen","outcome":"auth_required"}]}
