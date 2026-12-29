@@ -1,0 +1,1 @@
+{"slug":"a13fac7676ecbcbc","names":["io.github.rafamessias/obraguru-sinapi"],"host":"app.obra.guru","endpoint":"https://app.obra.guru/mcp/orcamento","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"a9b9e01599f9c3fa","names":["io.github.manuelec/vivaldi-cycling-mcp"],"host":"mcp.vivaldi-cycling.app","endpoint":"https://mcp.vivaldi-cycling.app/physics/mcp","first_seen":"2026-12-29","listed":true,"outcome":"protocol_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"protocol_error"}]}

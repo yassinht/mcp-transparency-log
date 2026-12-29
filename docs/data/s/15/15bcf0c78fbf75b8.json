@@ -1,0 +1,1 @@
+{"slug":"15bcf0c78fbf75b8","names":["io.github.NoizAI/noiz"],"host":"noiz.ai","endpoint":"https://noiz.ai/v1/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

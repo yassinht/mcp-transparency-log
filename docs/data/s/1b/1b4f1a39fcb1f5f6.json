@@ -1,0 +1,1 @@
+{"slug":"1b4f1a39fcb1f5f6","names":["ac.anticheat/ocean-anticheat"],"host":"api.anticheat.ac","endpoint":"https://api.anticheat.ac/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

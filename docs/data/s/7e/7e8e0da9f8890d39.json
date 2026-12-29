@@ -1,0 +1,1 @@
+{"slug":"7e8e0da9f8890d39","names":["app.screentaste/screentaste"],"host":"my.screentaste.app","endpoint":"https://my.screentaste.app/api/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

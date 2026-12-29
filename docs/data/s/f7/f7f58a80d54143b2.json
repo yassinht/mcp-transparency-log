@@ -1,0 +1,1 @@
+{"slug":"f7f58a80d54143b2","names":["com.pdfghost/pdf-ghost"],"host":"api.pdfghost.com","endpoint":"https://api.pdfghost.com/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"2585a6df6cdc5b5e","names":["io.github.jdetechus/ezmeals-mcp"],"host":"mcp.ezmealsplan.com","endpoint":"https://mcp.ezmealsplan.com/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

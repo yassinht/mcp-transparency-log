@@ -1,0 +1,1 @@
+{"slug":"2d4113077cc12216","names":["com.itbidsapi/itbidsapi"],"host":"api.itbidsapi.com","endpoint":"https://api.itbidsapi.com/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

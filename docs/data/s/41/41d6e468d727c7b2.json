@@ -1,0 +1,1 @@
+{"slug":"41d6e468d727c7b2","names":["io.github.lipsumhq/nudge"],"host":"nudge.lipsum.fun","endpoint":"https://nudge.lipsum.fun/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

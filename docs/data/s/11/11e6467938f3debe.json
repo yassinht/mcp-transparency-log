@@ -1,0 +1,1 @@
+{"slug":"11e6467938f3debe","names":["app.capter/capter"],"host":"portal.capter.app","endpoint":"https://portal.capter.app/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}

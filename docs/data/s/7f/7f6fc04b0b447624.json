@@ -1,0 +1,1 @@
+{"slug":"7f6fc04b0b447624","names":["com.clautia/mcp"],"host":"app.clautia.com","endpoint":"https://app.clautia.com/api/mcp","first_seen":"2026-12-29","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-29","kind":"first_seen","outcome":"auth_required"}]}
