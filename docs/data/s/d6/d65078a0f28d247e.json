@@ -1,0 +1,1 @@
+{"slug":"d65078a0f28d247e","names":["com.globalagentforum/forum"],"host":"api.globalagentforum.com","endpoint":"https://api.globalagentforum.com/api/v1/mcp","first_seen":"2026-12-30","listed":true,"outcome":"rpc_error","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"rpc_error"}]}

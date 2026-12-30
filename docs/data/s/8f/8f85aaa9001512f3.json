@@ -1,0 +1,1 @@
+{"slug":"8f85aaa9001512f3","names":["legal.cortega/connector"],"host":"mcp.cortega.legal","endpoint":"https://mcp.cortega.legal/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

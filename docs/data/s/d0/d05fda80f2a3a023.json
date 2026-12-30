@@ -1,0 +1,1 @@
+{"slug":"d05fda80f2a3a023","names":["br.app.volte/volte"],"host":"api.volte.app.br","endpoint":"https://api.volte.app.br/api/v1/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

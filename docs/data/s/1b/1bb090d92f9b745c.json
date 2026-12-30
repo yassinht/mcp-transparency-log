@@ -1,0 +1,1 @@
+{"slug":"1bb090d92f9b745c","names":["io.github.figranium/figranium-mcp"],"host":"mcp.figranium.dev","endpoint":"https://mcp.figranium.dev/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

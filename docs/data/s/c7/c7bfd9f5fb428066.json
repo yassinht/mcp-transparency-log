@@ -1,0 +1,1 @@
+{"slug":"c7bfd9f5fb428066","names":["io.mapaudit/map-audit"],"host":"mapaudit.io","endpoint":"https://mapaudit.io/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

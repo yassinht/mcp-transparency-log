@@ -1,0 +1,1 @@
+{"slug":"f4a5b20d72223f69","names":["com.supavigent/brand-protection"],"host":"supavigent.com","endpoint":"https://supavigent.com/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

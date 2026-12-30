@@ -1,0 +1,1 @@
+{"slug":"e9097dd1012a26f8","names":["app.gomameshi/gomameshi"],"host":"gomameshi.app","endpoint":"https://gomameshi.app/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

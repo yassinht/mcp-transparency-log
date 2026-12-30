@@ -1,0 +1,1 @@
+{"slug":"e2386b6a1aa1c1e6","names":["io.github.hiobuy/hiobuy-mcp-server"],"host":"api.hiobuy.com","endpoint":"https://api.hiobuy.com/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

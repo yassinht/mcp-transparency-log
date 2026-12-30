@@ -1,0 +1,1 @@
+{"slug":"944a2185b8c026c2","names":["com.purposebuiltautomation/lantern-stoat"],"host":"checkout.purposebuiltautomation.com","endpoint":"https://checkout.purposebuiltautomation.com/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

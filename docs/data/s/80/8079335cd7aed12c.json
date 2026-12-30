@@ -1,0 +1,1 @@
+{"slug":"8079335cd7aed12c","names":["io.github.signetloom/sec-edgar-form-d-funding-leads"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=polynobi/sec-edgar-form-d-funding-leads","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}

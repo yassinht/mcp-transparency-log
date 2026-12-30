@@ -1,0 +1,1 @@
+{"slug":"77bb31123e3131d6","names":["co.miraiminds.voice/voice-infra"],"host":"console.voice.miraiminds.co","endpoint":"https://console.voice.miraiminds.co/mcp","first_seen":"2026-12-30","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-30","kind":"first_seen","outcome":"auth_required"}]}
