@@ -1,0 +1,1 @@
+{"slug":"81af7ffca9c93b27","names":["io.github.myRed-orbit/smm-red-mcp"],"host":"smm.red","endpoint":"https://smm.red/mcp/oauth","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

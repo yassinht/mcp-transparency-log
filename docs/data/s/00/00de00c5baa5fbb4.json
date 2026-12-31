@@ -1,0 +1,1 @@
+{"slug":"00de00c5baa5fbb4","names":["io.github.YallaDo/yallado-mcp"],"host":"yallado.tech","endpoint":"https://yallado.tech/api/mcp/account","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

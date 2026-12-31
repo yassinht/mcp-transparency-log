@@ -1,0 +1,1 @@
+{"slug":"62fe65ae95bbe473","names":["io.github.suvashin/ats-jobs-mcp"],"host":"lightbreak--career-site-ats-jobs-api.apify.actor","endpoint":"https://lightbreak--career-site-ats-jobs-api.apify.actor/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

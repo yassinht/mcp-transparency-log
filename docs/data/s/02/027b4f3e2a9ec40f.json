@@ -1,0 +1,1 @@
+{"slug":"027b4f3e2a9ec40f","names":["gg.barcodes/ebay-sold-prices"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=barcodesgg/ebay-sold-prices","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

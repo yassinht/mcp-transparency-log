@@ -1,0 +1,1 @@
+{"slug":"5614c74114acc805","names":["io.github.kuini-1/crypto-phishing-sanctions-checker"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com?tools=candy.s/crypto-phishing-sanctions-checker","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

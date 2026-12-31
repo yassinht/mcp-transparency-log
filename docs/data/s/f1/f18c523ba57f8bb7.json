@@ -1,0 +1,1 @@
+{"slug":"f18c523ba57f8bb7","names":["pm.pragma/pragma"],"host":"api.pragma.pm","endpoint":"https://api.pragma.pm/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"aad36894cf9923a8","names":["com.malfors/malfors"],"host":"app.malfors.com","endpoint":"https://app.malfors.com/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

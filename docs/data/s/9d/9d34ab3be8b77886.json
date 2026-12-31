@@ -1,0 +1,1 @@
+{"slug":"9d34ab3be8b77886","names":["io.github.Frankmolina/social-video-transcript-gpu-mcp"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=Veniron/social-video-transcript-gpu-mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

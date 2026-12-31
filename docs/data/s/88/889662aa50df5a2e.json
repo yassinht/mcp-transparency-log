@@ -1,0 +1,1 @@
+{"slug":"889662aa50df5a2e","names":["com.paperingo/paperingo"],"host":"api.paperingo.com","endpoint":"https://api.paperingo.com/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

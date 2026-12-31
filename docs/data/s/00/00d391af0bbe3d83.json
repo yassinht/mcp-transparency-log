@@ -1,0 +1,1 @@
+{"slug":"00d391af0bbe3d83","names":["app.snowmachine/contractor"],"host":"app.snowmachine.app","endpoint":"https://app.snowmachine.app/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"600b84046c64634b","names":["ai.caddie-app/caddie"],"host":"api.caddieapp.dev","endpoint":"https://api.caddieapp.dev/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

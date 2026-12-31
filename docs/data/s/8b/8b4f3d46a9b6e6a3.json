@@ -1,0 +1,1 @@
+{"slug":"8b4f3d46a9b6e6a3","names":["ai.discoveredby/mcp"],"host":"api.discoveredby.ai","endpoint":"https://api.discoveredby.ai/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}

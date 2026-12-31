@@ -1,0 +1,1 @@
+{"slug":"519db09535620020","names":["co.zamaf/mcp"],"host":"8r24qrl7n2.execute-api.us-east-1.amazonaws.com","endpoint":"https://8r24qrl7n2.execute-api.us-east-1.amazonaws.com/mcp","first_seen":"2026-12-31","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2026-12-31","kind":"first_seen","outcome":"auth_required"}]}
