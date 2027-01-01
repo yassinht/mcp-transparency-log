@@ -1,0 +1,1 @@
+{"slug":"5ed0d90d3013a282","names":["pl.landfeed/landfeed"],"host":"api.landfeed.pl","endpoint":"https://api.landfeed.pl/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

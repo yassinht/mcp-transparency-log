@@ -1,0 +1,1 @@
+{"slug":"1521d38c5acc4e31","names":["ai.gofig/gofig"],"host":"app.gofig.ai","endpoint":"https://app.gofig.ai/api/mcp/http/","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

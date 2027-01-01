@@ -1,0 +1,1 @@
+{"slug":"d2674be1b18fb890","names":["report.barcode/lookup"],"host":"barcode.report","endpoint":"https://barcode.report/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

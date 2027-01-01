@@ -1,0 +1,1 @@
+{"slug":"dbd9930c3ebdea8c","names":["ch.vorsorgefonds/vorsorgedaten"],"host":"vorsorgefonds.ch","endpoint":"https://vorsorgefonds.ch/api/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"3c318ef856307044","names":["app.jobmax/jobmax"],"host":"web.jobmax.app","endpoint":"https://web.jobmax.app/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

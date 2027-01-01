@@ -1,0 +1,1 @@
+{"slug":"f2d6f16c2dfb4a07","names":["io.agtim/agent-mail"],"host":"mail.agtim.io","endpoint":"https://mail.agtim.io/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

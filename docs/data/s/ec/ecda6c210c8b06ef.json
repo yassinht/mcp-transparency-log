@@ -1,0 +1,1 @@
+{"slug":"ecda6c210c8b06ef","names":["app.made/made-mcp"],"host":"mcp.made.app","endpoint":"https://mcp.made.app/ads/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

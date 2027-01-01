@@ -1,0 +1,1 @@
+{"slug":"327c000bd972a1bf","names":["io.github.PGHQdev/openscreenshot"],"host":"api.openscreenshot.app","endpoint":"https://api.openscreenshot.app/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

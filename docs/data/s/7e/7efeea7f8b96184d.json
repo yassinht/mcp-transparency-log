@@ -1,0 +1,1 @@
+{"slug":"7efeea7f8b96184d","names":["com.stillwater-data/company-hiring-snapshot"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=domed_offshoot/company-hiring-snapshot","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}

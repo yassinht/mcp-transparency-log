@@ -1,0 +1,1 @@
+{"slug":"6b7d6bb87b61e6da","names":["co.supatable/mcp"],"host":"mcp.supatable.co","endpoint":"https://mcp.supatable.co/api/v1/mcp","first_seen":"2027-01-01","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-01","kind":"first_seen","outcome":"auth_required"}]}
