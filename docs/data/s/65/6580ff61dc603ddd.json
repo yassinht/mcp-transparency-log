@@ -1,0 +1,1 @@
+{"slug":"6580ff61dc603ddd","names":["io.github.OpenChatRun/openchat"],"host":"app.openchat.run","endpoint":"https://app.openchat.run/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

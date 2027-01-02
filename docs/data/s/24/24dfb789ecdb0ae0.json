@@ -1,0 +1,1 @@
+{"slug":"24dfb789ecdb0ae0","names":["io.github.japan-ai-tools/japanese-invoice-check"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=nexus-tools/jp-invoice-check-apify","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

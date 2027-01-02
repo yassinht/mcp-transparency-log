@@ -1,0 +1,1 @@
+{"slug":"9957129a31e6e643","names":["io.github.wallingford/yoursay"],"host":"yoursay.org.uk","endpoint":"https://yoursay.org.uk/mcp-assistant","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"fd86dd8d9e639615","names":["com.thejobsapi/jobs"],"host":"thejobsapi.com","endpoint":"https://thejobsapi.com/mcp/oauth","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

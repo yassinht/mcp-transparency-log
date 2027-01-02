@@ -1,0 +1,1 @@
+{"slug":"f9227b4d95f1cfee","names":["io.github.benthepythondev00/amazon-bestsellers-scraper"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?actors=benthepythondev/amazon-bestsellers-scraper","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

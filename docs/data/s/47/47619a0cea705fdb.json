@@ -1,0 +1,1 @@
+{"slug":"47619a0cea705fdb","names":["io.github.AIDiyTeams/tomako","io.github.TomakoAI/tomako"],"host":"tomako.ai","endpoint":"https://tomako.ai/api/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

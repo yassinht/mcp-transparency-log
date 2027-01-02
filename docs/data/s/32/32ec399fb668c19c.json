@@ -1,0 +1,1 @@
+{"slug":"32ec399fb668c19c","names":["ai.mutalaa/mutalaa"],"host":"app.mutalaa.ai","endpoint":"https://app.mutalaa.ai/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

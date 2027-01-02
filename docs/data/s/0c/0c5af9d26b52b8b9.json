@@ -1,0 +1,1 @@
+{"slug":"0c5af9d26b52b8b9","names":["io.github.japan-ai-tools/bulk-file-downloader"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=nexus-tools/download-files-from-url-list","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

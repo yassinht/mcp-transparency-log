@@ -1,0 +1,1 @@
+{"slug":"37f96cb0292a5746","names":["br.com.vyntralabs/anuncios"],"host":"api.vyntralabs.com.br","endpoint":"https://api.vyntralabs.com.br/conectores/anuncios/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

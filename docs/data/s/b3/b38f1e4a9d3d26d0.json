@@ -1,0 +1,1 @@
+{"slug":"b38f1e4a9d3d26d0","names":["com.gethyvo/hyvo"],"host":"api.gethyvo.com","endpoint":"https://api.gethyvo.com/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"e89e1a42fa1eaf68","names":["com.highestnumberwins/hnw"],"host":"highestnumberwins.com","endpoint":"https://highestnumberwins.com/api/mcp/account","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

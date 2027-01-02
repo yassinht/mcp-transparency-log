@@ -1,0 +1,1 @@
+{"slug":"1d95ff0c69587749","names":["de.jobs-database/jobs"],"host":"api.jobs-database.de","endpoint":"https://api.jobs-database.de/mcp/account","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

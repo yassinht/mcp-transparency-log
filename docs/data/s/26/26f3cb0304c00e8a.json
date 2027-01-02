@@ -1,0 +1,1 @@
+{"slug":"26f3cb0304c00e8a","names":["com.plotmymoney/plot-my-money"],"host":"plotmymoney.com","endpoint":"https://plotmymoney.com/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

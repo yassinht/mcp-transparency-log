@@ -1,0 +1,1 @@
+{"slug":"4fd25f76dc3d05e3","names":["com.pagespool/cad-lisp"],"host":"api.pagespool.com","endpoint":"https://api.pagespool.com/mcp/cadlisp/","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

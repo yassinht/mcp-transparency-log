@@ -1,0 +1,1 @@
+{"slug":"fb34e48171cedc9f","names":["co.dnscheck/dnscheck"],"host":"www.dnscheck.co","endpoint":"https://www.dnscheck.co/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

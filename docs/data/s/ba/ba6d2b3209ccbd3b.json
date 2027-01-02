@@ -1,0 +1,1 @@
+{"slug":"ba6d2b3209ccbd3b","names":["app.foko.mcp/foko"],"host":"mcp.foko.app","endpoint":"https://mcp.foko.app/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

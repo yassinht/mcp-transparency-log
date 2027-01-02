@@ -1,0 +1,1 @@
+{"slug":"8cab34d20e41bc1b","names":["com.ludofabric/ludofabric"],"host":"api.ludofabric.com","endpoint":"https://api.ludofabric.com/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

@@ -1,0 +1,1 @@
+{"slug":"5cca1b97d6dbea29","names":["com.brevily/partners"],"host":"api.brevily.com","endpoint":"https://api.brevily.com/partners/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

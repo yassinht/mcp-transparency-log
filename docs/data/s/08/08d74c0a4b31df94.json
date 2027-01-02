@@ -1,0 +1,1 @@
+{"slug":"08d74c0a4b31df94","names":["dev.exe/mcp"],"host":"exe.dev","endpoint":"https://exe.dev/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

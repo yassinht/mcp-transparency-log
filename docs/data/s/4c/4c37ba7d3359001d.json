@@ -1,0 +1,1 @@
+{"slug":"4c37ba7d3359001d","names":["io.github.japan-ai-tools/pdf-text-tables-ocr"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=nexus-tools/pdf-extractor","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

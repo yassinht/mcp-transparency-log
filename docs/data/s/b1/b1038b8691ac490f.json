@@ -1,0 +1,1 @@
+{"slug":"b1038b8691ac490f","names":["com.matchmestudio/matchmestudio-mcp"],"host":"matchmestudio.com","endpoint":"https://matchmestudio.com/api/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

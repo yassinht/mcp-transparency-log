@@ -1,0 +1,1 @@
+{"slug":"4ec9da8d00fcf028","names":["eu.walletwerk/walletwerk"],"host":"app.walletwerk.eu","endpoint":"https://app.walletwerk.eu/api/mcp","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

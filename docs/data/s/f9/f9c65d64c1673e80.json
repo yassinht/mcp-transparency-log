@@ -1,0 +1,1 @@
+{"slug":"f9c65d64c1673e80","names":["com.fifuturelabs/ats-jobs-monitor"],"host":"mcp.apify.com","endpoint":"https://mcp.apify.com/?tools=fifuturelabs/greenhouse-lever-ashby-jobs-monitor","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

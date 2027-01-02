@@ -1,0 +1,1 @@
+{"slug":"8f1b039eb09759ac","names":["ai.productbay/productbay"],"host":"integrations.productbay.ai","endpoint":"https://integrations.productbay.ai/mcp/directory","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}

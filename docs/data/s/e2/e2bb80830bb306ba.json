@@ -1,0 +1,1 @@
+{"slug":"e2bb80830bb306ba","names":["com.camsbiometrics/cams-biometric-agent"],"host":"agents.camsbiometrics.com","endpoint":"https://agents.camsbiometrics.com/","first_seen":"2027-01-02","listed":true,"outcome":"auth_required","tools":0,"changes":0,"flags":[],"events":[{"date":"2027-01-02","kind":"first_seen","outcome":"auth_required"}]}
